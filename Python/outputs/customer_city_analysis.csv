@@ -1,0 +1,4311 @@
+﻿customer_city,customer_state,unique_customers
+sao paulo,SP,14984
+rio de janeiro,RJ,6620
+belo horizonte,MG,2672
+brasilia,DF,2069
+curitiba,PR,1465
+campinas,SP,1398
+porto alegre,RS,1326
+salvador,BA,1209
+guarulhos,SP,1153
+sao bernardo do campo,SP,908
+niteroi,RJ,811
+santo andre,SP,768
+osasco,SP,717
+santos,SP,692
+goiania,GO,671
+sao jose dos campos,SP,666
+fortaleza,CE,643
+sorocaba,SP,610
+recife,PE,590
+jundiai,SP,547
+florianopolis,SC,546
+ribeirao preto,SP,489
+belem,PA,432
+nova iguacu,RJ,432
+barueri,SP,419
+contagem,MG,417
+juiz de fora,MG,415
+sao goncalo,RJ,399
+mogi das cruzes,SP,371
+uberlandia,MG,367
+vitoria,ES,366
+piracicaba,SP,360
+sao luis,MA,341
+sao jose do rio preto,SP,330
+vila velha,ES,325
+carapicuiba,SP,320
+campo grande,MS,315
+maua,SP,314
+londrina,PR,298
+praia grande,SP,292
+taboao da serra,SP,285
+serra,ES,278
+diadema,SP,274
+teresina,PI,271
+indaiatuba,SP,269
+bauru,SP,267
+sao caetano do sul,SP,267
+taubate,SP,266
+duque de caxias,RJ,262
+maringa,PR,261
+joinville,SC,260
+cotia,SP,244
+maceio,AL,243
+cuiaba,MT,242
+joao pessoa,PB,241
+campos dos goytacazes,RJ,235
+macae,RJ,232
+sao carlos,SP,226
+volta redonda,RJ,226
+suzano,SP,222
+petropolis,RJ,220
+americana,SP,220
+aracaju,SE,220
+guaruja,SP,215
+caxias do sul,RS,213
+montes claros,MG,206
+natal,RN,203
+canoas,RS,202
+betim,MG,201
+marilia,SP,195
+jacarei,SP,189
+santa maria,RS,188
+blumenau,SC,183
+uberaba,MG,182
+limeira,SP,181
+pelotas,RS,180
+valinhos,SP,178
+sumare,SP,177
+santana de parnaiba,SP,177
+feira de santana,BA,176
+itapevi,SP,169
+ipatinga,MG,168
+sao jose,SC,166
+itaquaquecetuba,SP,166
+embu das artes,SP,162
+sao vicente,SP,161
+franca,SP,160
+presidente prudente,SP,158
+atibaia,SP,154
+araraquara,SP,150
+rio claro,SP,148
+cascavel,PR,146
+nova friburgo,RJ,145
+hortolandia,SP,143
+braganca paulista,SP,142
+governador valadares,MG,140
+divinopolis,MG,136
+cariacica,ES,136
+marica,RJ,136
+aracatuba,SP,136
+manaus,AM,135
+ponta grossa,PR,135
+rio das ostras,RJ,135
+jaboatao dos guararapes,PE,134
+itu,SP,133
+sao joao de meriti,RJ,130
+sao jose dos pinhais,PR,128
+paulinia,SP,125
+pouso alegre,MG,124
+sete lagoas,MG,123
+rio grande,RS,122
+barra mansa,RJ,120
+novo hamburgo,RS,120
+itajai,SC,118
+santa barbara d'oeste,SP,118
+cachoeiro de itapemirim,ES,118
+pocos de caldas,MG,117
+cabo frio,RJ,116
+resende,RJ,115
+teresopolis,RJ,115
+passo fundo,RS,112
+anapolis,GO,110
+belford roxo,RJ,109
+gravatai,RS,108
+ribeirao pires,SP,107
+ferraz de vasconcelos,SP,107
+mage,RJ,106
+nilopolis,RJ,105
+porto velho,RO,105
+aparecida de goiania,GO,104
+franco da rocha,SP,104
+sao leopoldo,RS,101
+chapeco,SC,99
+botucatu,SP,99
+cajamar,SP,99
+caieiras,SP,99
+balneario camboriu,SC,98
+patos de minas,MG,97
+guaratingueta,SP,97
+itapecerica da serra,SP,97
+ribeirao das neves,MG,96
+pindamonhangaba,SP,96
+nova lima,MG,95
+itatiba,SP,94
+vinhedo,SP,94
+palhoca,SC,94
+francisco morato,SP,93
+criciuma,SC,93
+salto,SP,93
+olinda,PE,92
+santa luzia,MG,91
+vitoria da conquista,BA,91
+itajuba,MG,91
+palmas,TO,90
+araras,SP,89
+caraguatatuba,SP,88
+mogi-guacu,SP,88
+vicosa,MG,87
+foz do iguacu,PR,85
+ananindeua,PA,85
+jaragua do sul,SC,85
+votorantim,SP,84
+varginha,MG,84
+conselheiro lafaiete,MG,83
+angra dos reis,RJ,82
+lages,SC,81
+poa,SP,81
+lavras,MG,81
+jandira,SP,79
+itabira,MG,79
+assis,SP,79
+ourinhos,SP,79
+lorena,SP,78
+araxa,MG,78
+itanhaem,SP,77
+sao roque,SP,77
+itapetininga,SP,77
+sao joao da boa vista,SP,76
+cubatao,SP,76
+birigui,SP,76
+araruama,RJ,75
+varzea paulista,SP,75
+barbacena,MG,74
+mairipora,SP,74
+teofilo otoni,MG,73
+tatui,SP,73
+mesquita,RJ,73
+lauro de freitas,BA,73
+ilheus,BA,72
+barretos,SP,72
+jau,SP,72
+ubatuba,SP,72
+cacapava,SP,72
+mogi mirim,SP,71
+catanduva,SP,71
+toledo,PR,70
+viamao,RS,70
+pinhais,PR,69
+cachoeirinha,RS,68
+campina grande,PB,68
+pirassununga,SP,67
+aruja,SP,66
+sao joao del rei,MG,66
+rio branco,AC,66
+manhuacu,MG,65
+rio verde,GO,65
+petrolina,PE,65
+guarapuava,PR,64
+muriae,MG,64
+caruaru,PE,64
+guarapari,ES,64
+bage,RS,64
+colatina,ES,63
+avare,SP,63
+jaguariuna,SP,62
+votuporanga,SP,61
+linhares,ES,61
+amparo,SP,61
+caratinga,MG,61
+sertaozinho,SP,61
+paracatu,MG,60
+rondonopolis,MT,60
+santa cruz do sul,RS,60
+itabuna,BA,60
+colombo,PR,59
+dourados,MS,59
+camacari,BA,59
+sao sebastiao,SP,59
+paranagua,PR,58
+brusque,SC,57
+parnamirim,RN,57
+itaborai,RJ,57
+ouro preto,MG,56
+lagoa santa,MG,56
+tubarao,SC,55
+bento goncalves,RS,54
+lins,SP,54
+jatai,GO,54
+itauna,MG,54
+cruzeiro,SP,54
+campo mourao,PR,54
+tupa,SP,53
+itapira,SP,53
+fernandopolis,SP,53
+macapa,AP,53
+queimados,RJ,53
+unai,MG,53
+erechim,RS,53
+araguari,MG,53
+araucaria,PR,52
+itapeva,SP,52
+matao,SP,52
+jaboticabal,SP,52
+barra do pirai,RJ,51
+barreiras,BA,51
+timoteo,MG,51
+uba,MG,51
+nova serrana,MG,51
+pato branco,PR,51
+alvorada,RS,50
+francisco beltrao,PR,50
+ijui,RS,50
+apucarana,PR,50
+bebedouro,SP,50
+cosmopolis,SP,49
+concordia,SC,49
+boituva,SP,48
+uruguaiana,RS,48
+ibirite,MG,48
+leme,SP,48
+itaguai,RJ,47
+lajeado,RS,47
+campo limpo paulista,SP,47
+joao monlevade,MG,47
+videira,SC,47
+bertioga,SP,47
+ituiutaba,MG,47
+patrocinio,MG,46
+registro,SP,46
+paranavai,PR,46
+lencois paulista,SP,45
+embu-guacu,SP,45
+ilhabela,SP,45
+itaperuna,RJ,45
+sao bento do sul,SC,44
+juazeiro,BA,44
+itupeva,SP,44
+vespasiano,MG,44
+sao pedro da aldeia,RJ,44
+sao mateus,ES,44
+boa vista,RR,44
+sinop,MT,44
+peruibe,SP,43
+passos,MG,43
+santarem,PA,43
+vargem grande paulista,SP,43
+santo angelo,RS,43
+curvelo,MG,42
+artur nogueira,SP,42
+alfenas,MG,42
+itapema,SC,42
+louveira,SP,42
+tres coracoes,MG,42
+sao jose do rio pardo,SP,42
+coronel fabriciano,MG,41
+mongagua,SP,41
+andradina,SP,41
+tres lagoas,MS,41
+paulista,PE,41
+esteio,RS,41
+araguaina,TO,40
+umuarama,PR,40
+pedro leopoldo,MG,40
+sapucaia do sul,RS,40
+varzea grande,MT,40
+cacador,SC,40
+paulo afonso,BA,40
+pirapora,MG,40
+sao miguel do oeste,SC,40
+saquarema,RJ,40
+sabara,MG,40
+ponte nova,MG,39
+bom despacho,MG,39
+ouro branco,MG,39
+alagoinhas,BA,39
+aracruz,ES,39
+imperatriz,MA,39
+porto seguro,BA,38
+monte mor,SP,38
+nova odessa,SP,38
+olimpia,SP,38
+capao da canoa,RS,38
+guanambi,BA,38
+tres rios,RJ,38
+eunapolis,BA,37
+extrema,MG,37
+tiete,SP,37
+cianorte,PR,37
+campo largo,PR,37
+mossoro,RN,36
+valparaiso de goias,GO,36
+luis eduardo magalhaes,BA,36
+campo bom,RS,36
+itumbiara,GO,36
+caldas novas,GO,36
+penapolis,SP,36
+tremembe,SP,36
+sobral,CE,36
+paracambi,RJ,35
+vassouras,RJ,35
+adamantina,SP,35
+para de minas,MG,35
+caucaia,CE,35
+sao sebastiao do paraiso,MG,35
+pedreira,SP,34
+formosa,GO,34
+juazeiro do norte,CE,34
+santa rita do sapucai,MG,34
+santa cruz do rio pardo,SP,34
+jequie,BA,34
+japeri,RJ,34
+imbituba,SC,34
+alegrete,RS,34
+arapongas,PR,34
+osorio,RS,34
+capivari,SP,34
+almirante tamandare,PR,34
+guaira,SP,34
+taquaritinga,SP,33
+camaragibe,PE,33
+santa fe do sul,SP,33
+maracanau,CE,33
+rio do sul,SC,33
+telemaco borba,PR,33
+formiga,MG,32
+cataguases,MG,32
+mariana,MG,32
+mococa,SP,32
+monte alto,SP,32
+sao lourenco,MG,32
+seropedica,RJ,32
+valenca,BA,32
+cruz alta,RS,32
+santo antonio de padua,RJ,31
+itabirito,MG,31
+montenegro,RS,31
+guaxupe,MG,31
+sao joaquim da barra,SP,31
+catalao,GO,31
+cachoeira do sul,RS,31
+promissao,SP,31
+congonhas,MG,30
+luziania,GO,30
+ituverava,SP,30
+santa rosa,RS,30
+gramado,RS,30
+gaspar,SC,29
+guaiba,RS,29
+alem paraiba,MG,29
+mirassol,SP,29
+marechal candido rondon,PR,29
+ibiuna,SP,29
+navegantes,SC,29
+fazenda rio grande,PR,28
+mafra,SC,28
+itapolis,SP,28
+santo antonio de jesus,BA,28
+xanxere,SC,28
+corumba,MS,28
+miguel pereira,RJ,28
+valenca,RJ,28
+garca,SP,28
+orlandia,SP,28
+santa isabel,SP,28
+teixeira de freitas,BA,28
+piumhii,MG,28
+arapiraca,AL,28
+farroupilha,RS,28
+dracena,SP,28
+cerquilho,SP,28
+itarare,SP,27
+camboriu,SC,27
+rolandia,PR,27
+cambe,PR,27
+diamantina,MG,27
+armacao dos buzios,RJ,27
+barra bonita,SP,27
+rio bonito,RJ,27
+uniao da vitoria,PR,27
+primavera do leste,MT,27
+jales,SP,27
+canoinhas,SC,27
+tijucas,SC,27
+batatais,SP,26
+porto ferreira,SP,26
+presidente venceslau,SP,26
+indaial,SC,26
+santiago,RS,26
+frutal,MG,26
+joacaba,SC,26
+brumadinho,MG,26
+dois vizinhos,PR,25
+biguacu,SC,25
+cachoeira paulista,SP,25
+mineiros,GO,25
+sapiranga,RS,25
+garanhuns,PE,25
+caceres,MT,25
+altamira,PA,25
+arraial do cabo,RJ,25
+carangola,MG,25
+matinhos,PR,25
+tramandai,RS,25
+caete,MG,25
+campos do jordao,SP,24
+tangara da serra,MT,24
+nanuque,MG,24
+arcos,MG,24
+ilha solteira,SP,24
+trindade,GO,24
+rio grande da serra,SP,24
+carazinho,RS,24
+parauapebas,PA,24
+cornelio procopio,PR,24
+cordeiro,RJ,24
+venancio aires,RS,24
+barra do garcas,MT,24
+lucas do rio verde,MT,24
+capao bonito,SP,23
+sao gabriel,RS,23
+jacobina,BA,23
+guapimirim,RJ,23
+piedade,SP,23
+santa barbara,MG,23
+aguas de lindoia,SP,23
+gurupi,TO,23
+holambra,SP,23
+parnaiba,PI,23
+aparecida,SP,23
+sao fidelis,RJ,23
+dias d'avila,BA,23
+aguas lindas de goias,GO,23
+medianeira,PR,23
+mairinque,SP,23
+cravinhos,SP,23
+monte carmelo,MG,23
+castro,PR,22
+irati,PR,22
+salinas,MG,22
+coromandel,MG,22
+maraba,PA,22
+aracati,CE,22
+castanhal,PA,22
+presidente epitacio,SP,22
+porto feliz,SP,22
+ibitinga,SP,22
+vacaria,RS,22
+cabo de santo agostinho,PE,21
+viana,ES,21
+machado,MG,21
+santos dumont,MG,21
+cachoeiras de macacu,RJ,21
+campo belo,MG,21
+januaria,MG,21
+pitangui,MG,21
+bom jesus do itabapoana,RJ,21
+taquara,RS,21
+curitibanos,SC,21
+brumado,BA,21
+piracaia,SP,21
+oliveira,MG,21
+simoes filho,BA,21
+rancharia,SP,21
+pederneiras,SP,21
+icara,SC,21
+cambui,MG,20
+braco do norte,SC,20
+marau,RS,20
+sao gotardo,MG,20
+sorriso,MT,20
+capelinha,MG,20
+santana do livramento,RS,20
+sao manuel,SP,20
+ibiruba,RS,20
+tres pontas,MG,20
+carlos barbosa,RS,20
+juquitiba,SP,20
+garopaba,SC,20
+pereira barreto,SP,19
+crato,CE,19
+sarandi,PR,19
+santo antonio de posse,SP,19
+laranjeiras do sul,PR,19
+jaguariaiva,PR,19
+tambau,SP,19
+casimiro de abreu,RJ,19
+monte siao,MG,19
+estancia velha,RS,19
+claudio,MG,19
+miracema,RJ,19
+paraguacu paulista,SP,19
+monte azul paulista,SP,19
+viradouro,SP,18
+palmas,PR,18
+bambui,MG,18
+socorro,SP,18
+canela,RS,18
+vilhena,RO,18
+guanhaes,MG,18
+veranopolis,RS,18
+nova granada,SP,18
+ararangua,SC,18
+guararapes,SP,18
+picos,PI,18
+sarzedo,MG,18
+espirito santo do pinhal,SP,18
+quatro barras,PR,18
+jarinu,SP,18
+paraty,RJ,18
+espera feliz,MG,18
+barao de cocais,MG,18
+goianesia,GO,18
+bonfim paulista,SP,18
+guapore,RS,18
+dois irmaos,RS,18
+senhor do bonfim,BA,18
+iguaba grande,RJ,18
+piraju,SP,18
+conchal,SP,18
+barrinha,SP,17
+posse,GO,17
+laranjal paulista,SP,17
+paragominas,PA,17
+itapetinga,BA,17
+timbo,SC,17
+tucurui,PA,17
+palmital,SP,17
+mandaguari,PR,17
+floriano,PI,17
+paraiba do sul,RJ,17
+pompeia,SP,17
+caxambu,MG,17
+cerqueira cesar,SP,17
+pitangueiras,SP,17
+piuma,ES,17
+igrejinha,RS,17
+castelo,ES,17
+iracemapolis,SP,17
+penha,SC,17
+santo antonio da patrulha,RS,17
+nova venecia,ES,17
+juina,MT,17
+alegre,ES,17
+cruz das almas,BA,17
+bom jesus dos perdoes,SP,17
+leopoldina,MG,17
+itatiaia,RJ,17
+panambi,RS,17
+visconde do rio branco,MG,17
+campo novo do parecis,MT,16
+ipojuca,PE,16
+cordeiropolis,SP,16
+ji-parana,RO,16
+salgueiro,PE,16
+marataizes,ES,16
+ponta pora,MS,16
+santana do paraiso,MG,16
+janauba,MG,16
+estrela,RS,16
+novo horizonte,SP,16
+jacutinga,MG,16
+barra velha,SC,16
+patos,PB,16
+santa rita do passa quatro,SP,16
+caxias,MA,16
+santa vitoria,MG,16
+charqueadas,RS,16
+ipero,SP,16
+ouro fino,MG,16
+joao pinheiro,MG,16
+senador canedo,GO,16
+agudos,SP,16
+taquarituba,SP,16
+torres,RS,16
+marialva,PR,16
+agua boa,MT,16
+itaocara,RJ,16
+sao francisco do sul,SC,16
+candido mota,SP,16
+balsas,MA,16
+carmo do paranaiba,MG,16
+manhumirim,MG,16
+cajati,SP,16
+uruacu,GO,16
+osvaldo cruz,SP,15
+bombinhas,SC,15
+rio negro,PR,15
+novo gama,GO,15
+americo brasiliense,SP,15
+sao luiz gonzaga,RS,15
+fraiburgo,SC,15
+bariri,SP,15
+paraisopolis,MG,15
+jacarezinho,PR,15
+pariquera-acu,SP,15
+inhumas,GO,15
+santo antonio do monte,MG,15
+palmeira das missoes,RS,15
+vitoria de santo antao,PE,15
+cantagalo,RJ,15
+sao mateus do sul,PR,15
+santa adelia,SP,15
+nova era,MG,15
+lapa,PR,15
+nova prata,RS,15
+timon,MA,15
+cunha,SP,15
+bastos,SP,15
+iturama,MG,15
+sao borja,RS,15
+pirai,RJ,15
+sao joao da barra,RJ,15
+venda nova do imigrante,ES,15
+guacui,ES,15
+sao joao nepomuceno,MG,14
+conselheiro pena,MG,14
+itabaiana,SE,14
+ipora,GO,14
+vargem grande do sul,SP,14
+guariba,SP,14
+cangucu,RS,14
+campos novos,SC,14
+sao francisco de itabapoana,RJ,14
+itanhandu,MG,14
+santa maria de jetiba,ES,14
+porto uniao,SC,14
+feliz,RS,14
+quirinopolis,GO,14
+sao lourenco do sul,RS,14
+esmeraldas,MG,14
+iguape,SP,14
+serrinha,BA,14
+divino,MG,14
+serra negra,SP,14
+jaguare,ES,14
+chapadao do sul,MS,14
+iguatu,CE,14
+paranaiba,MS,14
+bom jardim,RJ,14
+almenara,MG,14
+sao gabriel da palha,ES,14
+ituporanga,SC,14
+pirapora do bom jesus,SP,14
+junqueiropolis,SP,14
+santo anastacio,SP,14
+taio,SC,14
+nossa senhora do socorro,SE,14
+piraquara,PR,14
+sao jose de ribamar,MA,14
+frederico westphalen,RS,14
+mirassol d'oeste,MT,14
+salto de pirapora,SP,13
+aperibe,RJ,13
+paraguacu,MG,13
+tupaciguara,MG,13
+italva,RJ,13
+descalvado,SP,13
+rio negrinho,SC,13
+imbe,RS,13
+jardinopolis,SP,13
+redencao,PA,13
+niquelandia,GO,13
+igarassu,PE,13
+buritis,MG,13
+conceicao de macabu,RJ,13
+santa cruz do capibaribe,PE,13
+aluminio,SP,13
+porangatu,GO,13
+santa maria da vitoria,BA,13
+marituba,PA,13
+loanda,PR,13
+eusebio,CE,13
+quata,SP,13
+natividade,RJ,13
+cacoal,RO,13
+quissama,RJ,13
+eldorado do sul,RS,13
+serrana,SP,13
+ipameri,GO,13
+pontal,SP,13
+ivoti,RS,13
+maracaju,MS,13
+barra de sao joao,RJ,13
+carmo,RJ,13
+mangaratiba,RJ,13
+pojuca,BA,13
+pirapozinho,SP,13
+parati,RJ,13
+miguelopolis,SP,13
+casa branca,SP,13
+taiobeiras,MG,13
+laguna,SC,13
+camaqua,RS,13
+lagoa vermelha,RS,13
+pinheiral,RJ,13
+bandeirantes,PR,13
+guaramirim,SC,13
+ibirama,SC,13
+palmeira,PR,13
+itapecerica,MG,12
+santa gertrudes,SP,12
+santa ines,MA,12
+sao pedro,SP,12
+brotas,SP,12
+itapiranga,SC,12
+sao francisco,MG,12
+cafelandia,PR,12
+sao sebastiao do cai,RS,12
+matozinhos,MG,12
+tres marias,MG,12
+sacramento,MG,12
+sao lourenco da mata,PE,12
+tres de maio,RS,12
+irece,BA,12
+rosario do sul,RS,12
+santa rosa de viterbo,SP,12
+ibipora,PR,12
+parobe,RS,12
+lucelia,SP,12
+paty do alferes,RJ,12
+chavantes,SP,12
+cesario lange,SP,12
+teutonia,RS,12
+macatuba,SP,12
+mendes,RJ,12
+pinhalzinho,SP,12
+ibate,SP,12
+pilar do sul,SP,12
+teodoro sampaio,SP,12
+belo jardim,PE,12
+flores da cunha,RS,12
+sao jose do vale do rio preto,RJ,12
+quixada,CE,12
+bocaiuva,MG,12
+morrinhos,GO,12
+santa vitoria do palmar,RS,12
+ariquemes,RO,12
+araripina,PE,12
+pirajui,SP,12
+anchieta,ES,12
+matias barbosa,MG,12
+jose bonifacio,SP,12
+sao lourenco da serra,SP,12
+sao miguel arcanjo,SP,12
+conceicao do mato dentro,MG,12
+abaete,MG,12
+candeias,BA,12
+itamaraju,BA,12
+cajazeiras,PB,12
+tabapua,SP,12
+santo amaro da imperatriz,SC,12
+mirandopolis,SP,12
+forquilhinha,SC,12
+engenheiro coelho,SP,12
+presidente dutra,MA,12
+assis chateaubriand,PR,12
+rio das pedras,SP,11
+rio brilhante,MS,11
+araquari,SC,11
+coxim,MS,11
+costa rica,MS,11
+varzea da palma,MG,11
+itapipoca,CE,11
+aracoiaba da serra,SP,11
+treze tilias,SC,11
+tres passos,RS,11
+coronel vivida,PR,11
+ouroeste,SP,11
+afonso claudio,ES,11
+nova andradina,MS,11
+itaporanga,SP,11
+bacabal,MA,11
+mata de sao joao,BA,11
+gravata,PE,11
+faxinal dos guedes,SC,11
+andradas,MG,11
+raul soares,MG,11
+barroso,MG,11
+dois corregos,SP,11
+boa esperanca do sul,SP,11
+igarape,MG,11
+castilho,SP,11
+bezerros,PE,11
+encantado,RS,11
+raposos,MG,11
+capinopolis,MG,11
+goioere,PR,11
+goitacazes,RJ,11
+santo antonio da platina,PR,11
+pompeu,MG,11
+lagarto,SE,11
+tapiratiba,SP,11
+mantena,MG,11
+limoeiro do norte,CE,11
+taquari,RS,11
+alvinopolis,MG,11
+abaetetuba,PA,11
+guararema,SP,11
+pires do rio,GO,11
+carandai,MG,11
+tanabi,SP,11
+triunfo,RS,11
+sao goncalo do sapucai,MG,10
+canarana,MT,10
+goiatuba,GO,10
+guarabira,PB,10
+sao joao,PR,10
+campo verde,MT,10
+palotina,PR,10
+paicandu,PR,10
+itajobi,SP,10
+palestina,SP,10
+itai,SP,10
+antonina,PR,10
+urussanga,SC,10
+sao lourenco do oeste,SC,10
+buri,SP,10
+caico,RN,10
+alta floresta,MT,10
+carmo do cajuru,MG,10
+vera cruz,SP,10
+cambara,PR,10
+auriflama,SP,10
+aimores,MG,10
+pradopolis,SP,10
+prata,MG,10
+balneario picarras,SC,10
+taua,CE,10
+portao,RS,10
+carpina,PE,10
+taguai,SP,10
+sombrio,SC,10
+minacu,GO,10
+mimoso do sul,ES,10
+garibaldi,RS,10
+planaltina,GO,10
+rolante,RS,10
+salesopolis,SP,10
+corinto,MG,10
+brejo santo,CE,10
+campo formoso,BA,10
+paraibuna,SP,10
+papucaia,RJ,10
+itaberaba,BA,10
+sao miguel do iguacu,PR,10
+aguai,SP,10
+maravilha,SC,10
+aguas da prata,SP,10
+julio de castilhos,RS,10
+urupes,SP,10
+charqueada,SP,10
+brodowski,SP,10
+catu,BA,10
+escada,PE,10
+querencia,MT,10
+regente feijo,SP,10
+embu,SP,10
+eloi mendes,MG,10
+biritiba-mirim,SP,10
+serra talhada,PE,10
+dom pedrito,RS,10
+nova xavantina,MT,10
+resplendor,MG,10
+piracanjuba,GO,10
+petrolandia,PE,10
+juquia,SP,10
+boa esperanca,MG,10
+fartura,SP,10
+campina grande do sul,PR,10
+campina verde,MG,10
+caetite,BA,10
+caconde,SP,10
+paranapanema,SP,10
+passa quatro,MG,10
+sao joao batista,SC,10
+paraiso do tocantins,TO,10
+morro agudo,SP,10
+capinzal,SC,10
+lagoa da prata,MG,10
+mostardas,RS,10
+jequitinhonha,MG,9
+candeias,MG,9
+abreu e lima,PE,9
+canaa dos carajas,PA,9
+girua,RS,9
+mangueirinha,PR,9
+goiana,PE,9
+piratininga,SP,9
+tapejara,RS,9
+santa cruz das palmeiras,SP,9
+xinguara,PA,9
+guaranesia,MG,9
+conceicao do coite,BA,9
+buritama,SP,9
+xaxim,SC,9
+sao marcos,RS,9
+primavera,SP,9
+potirendaba,SP,9
+faxinal,PR,9
+mateus leme,MG,9
+duartina,SP,9
+nepomuceno,MG,9
+santana,AP,9
+sidrolandia,MS,9
+andira,PR,9
+santa teresa,ES,9
+siqueira campos,PR,9
+estancia,SE,9
+ibia,MG,9
+arroio do meio,RS,9
+pinhalzinho,SC,9
+pesqueira,PE,9
+herval d'oeste,SC,9
+guaratuba,PR,9
+piquete,SP,9
+macaubas,BA,9
+mar de espanha,MG,9
+porecatu,PR,9
+lindoia,SP,9
+barra de sao francisco,ES,9
+porto belo,SC,9
+pontes e lacerda,MT,9
+santo amaro,BA,9
+pomerode,SC,9
+taruma,SP,9
+sao joaquim,SC,9
+sumidouro,RJ,9
+cajuru,SP,9
+morada nova,CE,9
+camanducaia,MG,9
+serafina correa,RS,9
+nova ponte,MG,9
+pau dos ferros,RN,9
+arapoti,PR,9
+aracuai,MG,9
+itaqui,RS,9
+paraopeba,MG,9
+rondon do para,PA,9
+sao simao,SP,9
+russas,CE,9
+schroeder,SC,9
+rio paranaiba,MG,9
+bom jesus da lapa,BA,9
+tiangua,CE,9
+alto paraiso de goias,GO,9
+ibaiti,PR,9
+monte aprazivel,SP,9
+borborema,SP,9
+aracariguama,SP,9
+itapoa,SC,9
+braganca,PA,9
+pedro de toledo,SP,9
+santa juliana,MG,9
+crateus,CE,9
+cicero dantas,BA,9
+buritizeiro,MG,9
+santa branca,SP,9
+conchas,SP,9
+santa helena de goias,GO,9
+santa helena,PR,9
+turmalina,MG,9
+monte santo de minas,MG,9
+itamonte,MG,9
+palmares,PE,9
+itacare,BA,8
+codo,MA,8
+angatuba,SP,8
+itaiopolis,SC,8
+colina,SP,8
+afogados da ingazeira,PE,8
+tucano,BA,8
+colider,MT,8
+sao felix do xingu,PA,8
+sao luis de montes belos,GO,8
+palmeira dos indios,AL,8
+anicuns,GO,8
+papanduva,SC,8
+aripuana,MT,8
+cocal,PI,8
+ouricuri,PE,8
+ico,CE,8
+lambari,MG,8
+lauro muller,SC,8
+icem,SP,8
+navirai,MS,8
+valparaiso,SP,8
+joao neiva,ES,8
+ipaba,MG,8
+trajano de moraes,RJ,8
+ipira,BA,8
+ipiau,BA,8
+capanema,PR,8
+astolfo dutra,MG,8
+arroio dos ratos,RS,8
+arraial d'ajuda,BA,8
+ibatiba,ES,8
+perdizes,MG,8
+perdoes,MG,8
+coroata,MA,8
+correia pinto,SC,8
+santo augusto,RS,8
+teotonio vilela,AL,8
+penedo,AL,8
+arinos,MG,8
+muzambinho,MG,8
+dores de campos,MG,8
+caetanopolis,MG,8
+ecoporanga,ES,8
+rio acima,MG,8
+jandaia do sul,PR,8
+ribeira do pombal,BA,8
+cananeia,SP,8
+bom jardim de minas,MG,8
+cacu,GO,8
+marilandia,ES,8
+nova petropolis,RS,8
+domingos martins,ES,8
+dourado,SP,8
+bilac,SP,8
+currais novos,RN,8
+nova londrina,PR,8
+nova esperanca,PR,8
+nova europa,SP,8
+maracai,SP,8
+camamu,BA,8
+sao jose da lapa,MG,8
+cajobi,SP,8
+ortigueira,PR,8
+jacare,SP,8
+goianira,GO,8
+goias,GO,8
+getulio vargas,RS,8
+pontal do parana,PR,8
+bonito,MS,8
+cristalina,GO,8
+cristina,MG,8
+alvares machado,SP,8
+jaguarao,RS,8
+carmo do rio claro,MG,8
+poco fundo,MG,8
+guaicara,SP,8
+pirangi,SP,8
+baixo guandu,ES,8
+baependi,MG,8
+piranguinho,MG,8
+sao joaquim de bicas,MG,8
+cidade ocidental,GO,8
+guara,SP,8
+botelhos,MG,8
+orleans,SC,8
+pinheiros,ES,8
+pirapetinga,MG,8
+santo antonio do jacinto,MG,8
+brasilia de minas,MG,8
+camocim,CE,8
+cambuci,RJ,8
+simonesia,MG,8
+nhandeara,SP,8
+mutum,MG,8
+fervedouro,MG,8
+porto nacional,TO,8
+mirai,MG,8
+encruzilhada do sul,RS,8
+sapezal,MT,8
+martinopolis,SP,8
+mambore,PR,8
+pinhao,PR,7
+cabedelo,PB,7
+vera cruz,BA,7
+piedade de caratinga,MG,7
+ibira,SP,7
+timbauba,PE,7
+ibotirama,BA,7
+itapui,SP,7
+inhapim,MG,7
+campo ere,SC,7
+rubiataba,GO,7
+horizontina,RS,7
+pimenta bueno,RO,7
+terra rica,PR,7
+santo cristo,RS,7
+sao jose do norte,RS,7
+lagoa formosa,MG,7
+cachoeira de minas,MG,7
+morro do chapeu,BA,7
+morungaba,SP,7
+lajedo,PE,7
+igarapava,SP,7
+ipaussu,SP,7
+campanha,MG,7
+inhambupe,BA,7
+madre de deus,BA,7
+ipanema,MG,7
+sao cristovao,SE,7
+campinorte,GO,7
+ubirata,PR,7
+conceicao do araguaia,PA,7
+sao gabriel do oeste,MS,7
+sao domingos do norte,ES,7
+comendador levy gasparian,RJ,7
+itabera,SP,7
+aparecida do taboado,MS,7
+paco do lumiar,MA,7
+sao bento do sapucai,SP,7
+vila valerio,ES,7
+acailandia,MA,7
+itamarandiba,MG,7
+itaguacu,ES,7
+sao goncalo do amarante,RN,7
+passo de torres,SC,7
+itapuranga,GO,7
+tocantinopolis,TO,7
+areal,RJ,7
+areado,MG,7
+arceburgo,MG,7
+imbituva,PR,7
+santa albertina,SP,7
+confresa,MT,7
+ruy barbosa,BA,7
+guaira,PR,7
+alto do rodrigues,RN,7
+cruzeiro do oeste,PR,7
+jaragua,GO,7
+missal,PR,7
+barra do corda,MA,7
+mucuri,BA,7
+porciuncula,RJ,7
+sousa,PB,7
+nucleo residencial pilar,BA,7
+general salgado,SP,7
+cruz,CE,7
+balneario pinhal,RS,7
+rolim de moura,RO,7
+rodeio,SC,7
+ceu azul,PR,7
+piripiri,PI,7
+malacacheta,MG,7
+ivaipora,PR,7
+avanhandava,SP,7
+sao raimundo nonato,PI,7
+sao joao dos patos,MA,7
+vila muriqui,RJ,7
+sao joao evangelista,MG,7
+bady bassitt,SP,7
+teixeiras,MG,7
+pirai do sul,PR,7
+prudentopolis,PR,7
+espumoso,RS,7
+simao dias,SE,7
+marmeleiro,PR,7
+bayeux,PB,7
+luis antonio,SP,7
+santa rita do araguaia,GO,7
+cerro largo,RS,7
+ceres,GO,7
+quedas do iguacu,PR,7
+ampere,PR,7
+catende,PE,7
+ervalia,MG,7
+dianopolis,TO,7
+potiragua,BA,7
+crixas,GO,7
+bela vista de goias,GO,7
+presidente getulio,SC,7
+silvania,GO,7
+casca,RS,7
+neropolis,GO,7
+ribeirao bonito,SP,7
+montanha,ES,7
+limoeiro,PE,7
+divinolandia,SP,7
+cafelandia,SP,7
+nova russas,CE,7
+chapadao do ceu,GO,7
+bom jesus,GO,7
+bom conselho,PE,7
+acopiara,CE,7
+santa maria madalena,RJ,7
+sao jeronimo,RS,7
+acreuna,GO,7
+campo maior,PI,7
+campos belos,GO,7
+virginopolis,MG,7
+xangri-la,RS,7
+aguas belas,PE,6
+tupi paulista,SP,6
+medeiros neto,BA,6
+abre campo,MG,6
+itapejara d'oeste,PR,6
+itaipulandia,PR,6
+campinas do sul,RS,6
+jaru,RO,6
+nova prata do iguacu,PR,6
+sao jose do calcado,ES,6
+abelardo luz,SC,6
+acarau,CE,6
+jeremoabo,BA,6
+comodoro,MT,6
+conceicao da aparecida,MG,6
+caninde,CE,6
+tres cachoeiras,RS,6
+apiaca,ES,6
+apiai,SP,6
+apiuna,SC,6
+tres coroas,RS,6
+itaberai,GO,6
+alpinopolis,MG,6
+monte alegre do sul,SP,6
+valente,BA,6
+dores do indaia,MG,6
+irapuru,SP,6
+itapaje,CE,6
+itapura,SP,6
+ipora do oeste,SC,6
+sao goncalo do rio abaixo,MG,6
+cabrobo,PE,6
+nazare paulista,SP,6
+alfredo chaves,ES,6
+parapua,SP,6
+trancoso,BA,6
+tocantins,MG,6
+itariri,SP,6
+santa rita de caldas,MG,6
+casa nova,BA,6
+cedral,SP,6
+realeza,PR,6
+reboucas,PR,6
+sananduva,RS,6
+santa cecilia,SC,6
+colorado,PR,6
+cabreuva,SP,6
+camapua,MS,6
+itobi,SP,6
+carai,MG,6
+cachoeira alta,GO,6
+butia,RS,6
+morro da fumaca,SC,6
+taquaritinga do norte,PE,6
+nova trento,SC,6
+santa rita,PB,6
+sabinopolis,MG,6
+coribe,BA,6
+sales oliveira,SP,6
+iacanga,SP,6
+hidrolandia,CE,6
+assai,PR,6
+astorga,PR,6
+pinhalao,PR,6
+sao joao do piaui,PI,6
+brazopolis,MG,6
+borda da mata,MG,6
+orizona,GO,6
+medina,MG,6
+mallet,PR,6
+mamanguape,PB,6
+esperanca,PB,6
+espigao do oeste,RO,6
+espinosa,MG,6
+esplanada,BA,6
+engenheiro paulo de frontin,RJ,6
+entre rios,BA,6
+entre rios de minas,MG,6
+eldorado,SP,6
+quixeramobim,CE,6
+regeneracao,PI,6
+mata verde,MG,6
+carlopolis,PR,6
+carmo da mata,MG,6
+cardoso,SP,6
+cardoso moreira,RJ,6
+tapes,RS,6
+guarani,MG,6
+seabra,BA,6
+seara,SC,6
+bom principio,RS,6
+guapiacu,SP,6
+guapo,GO,6
+gravatal,SC,6
+bananal,SP,6
+cosmorama,SP,6
+piratuba,SC,6
+california da barra,RJ,6
+camacan,BA,6
+sao jose da barra,MG,6
+sao sepe,RS,6
+ronda alta,RS,6
+rio novo do sul,ES,6
+tangua,RJ,6
+barbalha,CE,6
+barcarena,PA,6
+barra da estiva,BA,6
+nao-me-toque,RS,6
+catanduvas,SC,6
+catigua,SP,6
+catole do rocha,PB,6
+boa esperanca,ES,6
+ubaira,BA,6
+fronteira,MG,6
+santo amaro de campos,RJ,6
+mozarlandia,GO,6
+barreiros,PE,6
+jacunda,PA,6
+rio pardo,RS,6
+rio pomba,MG,6
+oeiras,PI,6
+novo cruzeiro,MG,6
+porto real,RJ,6
+amambai,MS,6
+uruara,PA,6
+cassia,MG,6
+fernando prestes,SP,6
+bofete,SP,6
+rio das flores,RJ,6
+rio largo,AL,6
+rio branco do sul,PR,6
+bicas,MG,6
+benedito novo,SC,6
+primeiro de maio,PR,6
+presidente bernardes,SP,6
+pacaembu,SP,6
+pacaja,PA,6
+pacajus,CE,6
+itambacuri,MG,6
+santa isabel do para,PA,6
+canavieiras,BA,6
+campos de julio,MT,6
+itaobim,MG,6
+marechal floriano,ES,5
+maragogi,AL,5
+colombia,SP,5
+cidreira,RS,5
+santa quiteria,CE,5
+buenopolis,MG,5
+sao miguel do araguaia,GO,5
+conceicao do castelo,ES,5
+conceicao do rio verde,MG,5
+sobradinho,BA,5
+soledade,RS,5
+soledade de minas,MG,5
+livramento de nossa senhora,BA,5
+euclides da cunha,BA,5
+queimadas,PB,5
+presidente olegario,MG,5
+eugenopolis,MG,5
+campos gerais,MG,5
+paracuru,CE,5
+palmeira d'oeste,SP,5
+anita garibaldi,SC,5
+tres fronteiras,SP,5
+sapucaia,RJ,5
+custodia,PE,5
+rio manso,MG,5
+jauru,MT,5
+firminopolis,GO,5
+prado,BA,5
+lima duarte,MG,5
+divinolandia de minas,MG,5
+dom eliseu,PA,5
+dom feliciano,RS,5
+iraquara,BA,5
+panorama,SP,5
+pacatuba,CE,5
+itapagipe,MG,5
+matupa,MT,5
+toritama,PE,5
+sao bento do una,PE,5
+cansancao,BA,5
+capanema,PA,5
+sao goncalo do amarante,CE,5
+tres barras,SC,5
+ipumirim,SC,5
+paramirim,BA,5
+cascavel,CE,5
+surubim,PE,5
+sirinhaem,PE,5
+bataguassu,MS,5
+martins soares,MG,5
+porto xavier,RS,5
+floresta,PE,5
+floresta,PR,5
+sao sebastiao do passe,BA,5
+ocaucu,SP,5
+una,BA,5
+alvorada,TO,5
+utinga,BA,5
+alto araguaia,MT,5
+vargem alta,ES,5
+vargem bonita,SC,5
+inacio martins,PR,5
+miguel calmon,BA,5
+torrinha,SP,5
+otacilio costa,SC,5
+ourilandia do norte,PA,5
+ribeirao claro,PR,5
+ribeirao do pinhal,PR,5
+cacapava do sul,RS,5
+igarata,SP,5
+araujos,MG,5
+arcoverde,PE,5
+arapora,MG,5
+pedra azul,MG,5
+jaiba,MG,5
+belo oriente,MG,5
+novo progresso,PA,5
+nova santa rita,RS,5
+juruaia,MG,5
+juara,MT,5
+rio pardo de minas,MG,5
+conquista,MG,5
+santa barbara d oeste,SP,5
+laurentino,SC,5
+pedro canario,ES,5
+paulo de faria,SP,5
+ladario,MS,5
+lago da pedra,MA,5
+lagoa da confusao,TO,5
+sooretama,ES,5
+sud mennucci,SP,5
+jacupiranga,SP,5
+jeceaba,MG,5
+nova mutum,MT,5
+estacao,RS,5
+jaguaribe,CE,5
+iconha,ES,5
+iepe,SP,5
+moreno,PE,5
+monte azul,MG,5
+capim grosso,BA,5
+ibirarema,SP,5
+peabiru,PR,5
+pecanha,MG,5
+ariranha,SP,5
+tombos,MG,5
+rio azul,PR,5
+frei inocencio,MG,5
+porteirinha,MG,5
+pombal,PB,5
+fundao,ES,5
+barra do ribeiro,RS,5
+tabatinga,SP,5
+tabira,PE,5
+cassilandia,MS,5
+carmopolis de minas,MG,5
+terra de areia,RS,5
+icapui,CE,5
+ibicarai,BA,5
+itau de minas,MG,5
+itauba,MT,5
+capitolio,MG,5
+capivari de baixo,SC,5
+santo estevao,BA,5
+sao tiago,MG,5
+balsamo,SP,5
+garuva,SC,5
+general carneiro,PR,5
+catas altas,MG,5
+estiva gerbi,SP,5
+quatigua,PR,5
+bituruna,PR,5
+andorinha,BA,5
+piritiba,BA,5
+caldas,MG,5
+bonito,PE,5
+sarandi,RS,5
+sao jose do ouro,RS,5
+monte belo,MG,5
+carapebus,RJ,5
+lagoa dourada,MG,5
+arroio do sal,RS,5
+perdigao,MG,5
+holambra ii,SP,5
+horizonte,CE,5
+remanso,BA,5
+japura,PR,5
+bocaina,SP,5
+serra dos aimores,MG,5
+roseira,SP,5
+sales,SP,5
+cidade gaucha,PR,5
+santa luzia,PB,5
+santa fe,PR,5
+jesuania,MG,5
+granja,CE,5
+guarei,SP,5
+mendes pimentel,MG,5
+macaiba,RN,5
+macau,RN,5
+alexania,GO,5
+aguas formosas,MG,5
+cambuquira,MG,5
+santo antonio do descoberto,GO,5
+brauna,SP,5
+sao romao,MG,5
+sao roque do canaa,ES,5
+sao miguel do guama,PA,5
+santo antonio do jardim,SP,5
+capitao leonidas marques,PR,5
+altos,PI,5
+quatis,RJ,5
+pinheiro machado,RS,5
+guabiruba,SC,5
+bananeiras,PB,5
+taiuva,SP,5
+tarabai,SP,5
+miracatu,SP,5
+orindiuva,SP,5
+mandaguacu,PR,5
+quatro bocas,PA,5
+elias fausto,SP,5
+rafard,SP,5
+alto parnaiba,MA,5
+guaraniacu,PR,5
+guaranta,SP,5
+guaranta do norte,MT,5
+diamante do norte,PR,5
+rio casca,MG,5
+colonia vitoria,PR,5
+ze doca,MA,5
+adolfo,SP,5
+trombudo central,SC,5
+sao carlos,SC,5
+jordania,MG,5
+senges,PR,5
+severinia,SP,5
+palmitos,SC,5
+santa cruz cabralia,BA,5
+sao francisco de paula,RS,5
+campos altos,MG,5
+viana,MA,5
+vazante,MG,5
+itanhomi,MG,4
+buerarema,BA,4
+buriticupu,MA,4
+cocalinho,MT,4
+feira nova,PE,4
+propria,SE,4
+queimadas,BA,4
+presidente tancredo neves,BA,4
+itapaci,GO,4
+itapemirim,ES,4
+itaperucu,PR,4
+itambe,PE,4
+canelinha,SC,4
+campos sales,CE,4
+sao domingos do prata,MG,4
+itabela,BA,4
+anta,RJ,4
+guarai,TO,4
+balneario barra do sul,SC,4
+macedonia,SP,4
+turvo,SC,4
+esperantina,PI,4
+quilombo,SC,4
+quintana,SP,4
+manoel ribas,PR,4
+mario campos,MG,4
+alto rio doce,MG,4
+carmo da cachoeira,MG,4
+carajas,PA,4
+rio bananal,ES,4
+diamantino,MT,4
+sapucai-mirim,MG,4
+tucuma,PA,4
+aiuruoca,MG,4
+avelar,RJ,4
+sao sebastiao da grama,SP,4
+bom jesus do galho,MG,4
+bom jesus do norte,ES,4
+bom repouso,MG,4
+ubaitaba,BA,4
+uibai,BA,4
+pinheiro,MA,4
+guadalupe,PI,4
+balneario arroio do silva,SC,4
+gouveia,MG,4
+ascurra,SC,4
+tarumirim,MG,4
+guaracai,SP,4
+guaraciaba do norte,CE,4
+bueno brandao,MG,4
+iaciara,GO,4
+iacu,BA,4
+iapu,MG,4
+guimarania,MG,4
+guaruja do sul,SC,4
+cameta,PA,4
+sao joao do paraiso,MG,4
+santo antonio do amparo,MG,4
+jesuitas,PR,4
+jijoca de jericoacoara,CE,4
+joanopolis,SP,4
+brejo da madre de deus,PE,4
+bonfim,MG,4
+nova bandeirantes,MT,4
+nova bassano,RS,4
+cacequi,RS,4
+santana da vargem,MG,4
+corrente,PI,4
+corumbaiba,GO,4
+conservatoria,RJ,4
+piranga,MG,4
+chopinzinho,PR,4
+chui,RS,4
+claudia,MT,4
+chapada,RS,4
+chapada dos guimaraes,MT,4
+chapada gaucha,MG,4
+governador portela,RJ,4
+grajau,MA,4
+goianapolis,GO,4
+pirenopolis,GO,4
+teolandia,BA,4
+ibiam,SC,4
+pien,PR,4
+pilao arcado,BA,4
+humaita,AM,4
+saltinho,SP,4
+roque gonzales,RS,4
+rosana,SP,4
+eliseu martins,PI,4
+eneas marques,PR,4
+japuiba,RJ,4
+sideropolis,SC,4
+silva jardim,RJ,4
+serra do ramalho,BA,4
+boa vista da aparecida,PR,4
+nova veneza,GO,4
+saudade do iguacu,PR,4
+saudades,SC,4
+rio novo,MG,4
+sao tomas de aquino,MG,4
+cocal do sul,SC,4
+cachoeira,BA,4
+caarapo,MS,4
+conceicao dos ouros,MG,4
+salto do jacui,RS,4
+salto do lontra,PR,4
+salto veloso,SC,4
+lagoa grande,MG,4
+juti,MS,4
+ibiraci,MG,4
+peixoto de azevedo,MT,4
+pejucara,RS,4
+cristais paulista,SP,4
+corupa,SC,4
+tanhacu,BA,4
+tailandia,PA,4
+mutuipe,BA,4
+nova santa rosa,PR,4
+quarai,RS,4
+munhoz,MG,4
+munhoz de melo,PR,4
+muqui,ES,4
+caiaponia,GO,4
+santanesia,RJ,4
+jacinto machado,SC,4
+planalto,PR,4
+gandu,BA,4
+sao simao,GO,4
+terra roxa,PR,4
+tibagi,PR,4
+uaua,BA,4
+poco verde,SE,4
+minas novas,MG,4
+gameleira,PE,4
+castelandia,GO,4
+santana do jacare,MG,4
+terra boa,PR,4
+pedra preta,MT,4
+pedrinhas paulista,SP,4
+ouro preto do oeste,RO,4
+itatinga,SP,4
+itiuba,BA,4
+capao do leao,RS,4
+crisopolis,BA,4
+condor,RS,4
+congonhal,MG,4
+jucurutu,RN,4
+lavinia,SP,4
+cabralia paulista,SP,4
+paulo frontin,PR,4
+pongai,SP,4
+barreirinhas,MA,4
+barro,CE,4
+jacui,MG,4
+nova fatima,PR,4
+fazenda nova,GO,4
+igaracu do tiete,SP,4
+morretes,PR,4
+morrinhos,CE,4
+sao benedito,CE,4
+arealva,SP,4
+araputanga,MT,4
+jaguaruana,CE,4
+jambeiro,SP,4
+sertanopolis,PR,4
+sete barras,SP,4
+bernardino de campos,SP,4
+bela cruz,CE,4
+joviania,GO,4
+cruzeiro do sul,RS,4
+rio piracicaba,MG,4
+iguatama,MG,4
+ilha comprida,SP,4
+ilha de itamaraca,PE,4
+ilhota,SC,4
+condado,PE,4
+parelhas,RN,4
+tiradentes,MG,4
+araguatins,TO,4
+arandu,SP,4
+aquidauana,MS,4
+itapeva,MG,4
+imbuia,SC,4
+nova olinda do maranhao,MA,4
+riachao do jacuipe,BA,4
+dumont,SP,4
+edeia,GO,4
+dom silverio,MG,4
+redencao,CE,4
+ribeirao,PE,4
+renascenca,PR,4
+araruna,PR,4
+urbano santos,MA,4
+uruana,GO,4
+urucui,PI,4
+joao lisboa,MA,4
+nazare,BA,4
+clementina,SP,4
+coaraci,BA,4
+altinopolis,SP,4
+joaquim nabuco,PE,4
+parauna,GO,4
+parnamirim,PE,4
+travessao,RJ,4
+timburi,SP,4
+mendonca,SP,4
+merces,MG,4
+indianopolis,PR,4
+maristela,SP,4
+moju,PA,4
+miranda,MS,4
+alcobaca,BA,4
+posto da mata,BA,4
+praia grande,SC,4
+florida paulista,SP,4
+rio preto,MG,4
+sao sebastiao do alto,RJ,4
+forquilha,CE,4
+mantenopolis,ES,4
+maracacume,MA,4
+maracas,BA,4
+catuipe,RS,4
+santo antonio das missoes,RS,4
+valenca do piaui,PI,4
+monte alegre de minas,MG,4
+dores do rio preto,ES,4
+rio bonito do iguacu,PR,4
+riacho de santana,BA,4
+rianapolis,GO,4
+irineopolis,SC,4
+padre bernardo,GO,4
+ipu,CE,4
+maurilandia,GO,4
+arace,ES,4
+campo do meio,MG,4
+ipua,SP,4
+paraipaba,CE,4
+paraiso,SP,4
+paranaita,MT,4
+santana do acarau,CE,4
+trindade,PE,4
+anta gorda,RS,4
+irapua,SP,4
+varjota,CE,4
+varre-sai,RJ,4
+figueira,PR,4
+bom sucesso,MG,4
+rio do campo,SC,4
+delmiro gouveia,AL,4
+cruzilia,MG,4
+rio branco,MT,4
+cuite,PB,4
+cunha pora,SC,4
+curiuva,PR,4
+fatima do sul,MS,4
+sertania,PE,4
+itaitinga,CE,4
+analandia,SP,4
+maravilhas,MG,4
+vila dos cabanos,PA,4
+palmares do sul,RS,4
+palma sola,SC,4
+agua doce do norte,ES,4
+alcinopolis,MS,4
+alto jequitiba,MG,4
+centenario do sul,PR,4
+santa maria de itabira,MG,4
+santa mariana,PR,4
+sao jose do cedro,SC,4
+sao jose do egito,PE,4
+juatuba,MG,4
+conceicao das pedras,MG,4
+itaipava,ES,4
+palmitinho,RS,4
+candelaria,RS,4
+candido de abreu,PR,4
+candiota,RS,4
+senador pompeu,CE,4
+bom jesus,PI,4
+palma,MG,4
+antonio prado,RS,4
+santa cruz de minas,MG,4
+santa cruz de monte castelo,PR,4
+santa cruz,RN,4
+volta grande,MG,4
+itapecuru mirim,MA,4
+canapolis,MG,4
+sao geraldo,MG,4
+abatia,PR,3
+xique-xique,BA,3
+vila rica,MT,3
+virgem da lapa,MG,3
+maranguape,CE,3
+acu,RN,3
+witmarsum,SC,3
+vitorino freire,MA,3
+itaituba,PA,3
+itambe,BA,3
+itaja,GO,3
+itajuipe,BA,3
+vere,PR,3
+vera cruz do oeste,PR,3
+vera cruz,RS,3
+vera,MT,3
+ventania,PR,3
+aguas de sao pedro,SP,3
+maripa,PR,3
+varzelandia,MG,3
+alfredo vasconcelos,MG,3
+verissimo,MG,3
+alto boa vista,MT,3
+alterosa,MG,3
+valentim gentil,SP,3
+vale real,RS,3
+urutai,GO,3
+urupa,RO,3
+pedra,PE,3
+paulistana,PI,3
+pauliceia,SP,3
+imigrante,RS,3
+imaculada,PB,3
+ilopolis,RS,3
+itarantim,BA,3
+itarana,ES,3
+inubia paulista,SP,3
+indiara,GO,3
+indiapora,SP,3
+indiana,SP,3
+paranaiguara,GO,3
+inaciolandia,GO,3
+ipiacu,MG,3
+ipiabas,RJ,3
+ibiai,MG,3
+pedro osorio,RS,3
+iati,PE,3
+ibimirim,PE,3
+ibicoara,BA,3
+pereiro,CE,3
+itirucu,BA,3
+itinga,MG,3
+olindina,BA,3
+ouro verde,SP,3
+pedro afonso,TO,3
+pedrinopolis,MG,3
+pedreiras,MA,3
+pedralva,MG,3
+patu,RN,3
+pedra bela,SP,3
+piranhas,GO,3
+guajara-mirim,RO,3
+grao para,SC,3
+oroco,PE,3
+oriente,SP,3
+itatim,BA,3
+ivate,PR,3
+pindobacu,BA,3
+pindare mirim,MA,3
+piedade dos gerais,MG,3
+piedade do rio grande,MG,3
+hidreletrica tucurui,PA,3
+herculandia,SP,3
+pilar,AL,3
+petrolandia,SC,3
+ibiapina,CE,3
+poloni,SP,3
+pocrane,MG,3
+goncalves,MG,3
+goianinha,RN,3
+goianesia do para,PA,3
+planalto,RS,3
+itubera,BA,3
+ituacu,BA,3
+jacaraci,BA,3
+jaborandi,SP,3
+novo sao joaquim,MT,3
+oscar bressane,SP,3
+pitanga,PR,3
+grao mogol,MG,3
+governador celso ramos,SC,3
+guapiara,SP,3
+pote,MG,3
+fortuna,MA,3
+formoso do araguaia,TO,3
+nuporanga,SP,3
+ivinhema,MS,3
+francisco sa,MG,3
+francisco badaro,MG,3
+gameleiras,MG,3
+fronteiras,PI,3
+pocinhos,PB,3
+gaurama,RS,3
+gastao vidigal,SP,3
+garrafao do norte,PA,3
+ponte serrada,SC,3
+piumhi,MG,3
+goiana,MG,3
+quinta do sol,PR,3
+esperantinopolis,MA,3
+quadra,SP,3
+estrela do norte,SP,3
+estreito,MA,3
+novo oriente,CE,3
+jaciara,MT,3
+extrema,RO,3
+prudente de morais,MG,3
+prados,MG,3
+pouso redondo,SC,3
+pouso alto,MG,3
+presidente dutra,BA,3
+formosa do rio preto,BA,3
+florestopolis,PR,3
+florestal,MG,3
+resende costa,MG,3
+reriutaba,CE,3
+recreio,MG,3
+dom pedro,MA,3
+restinga seca,RS,3
+nova olinda,CE,3
+nova veneza,SC,3
+nova soure,BA,3
+jaguari,RS,3
+japira,PR,3
+janiopolis,PR,3
+quixabeira,BA,3
+reginopolis,SP,3
+quixere,CE,3
+entre-ijuis,RS,3
+entre rios do oeste,PR,3
+descoberto,MG,3
+rinopolis,SP,3
+deputado irapuan pinheiro,CE,3
+dionisio cerqueira,SC,3
+ribeirao do sul,SP,3
+rio do pires,BA,3
+rio do oeste,SC,3
+jatoba,PE,3
+nova hartz,RS,3
+jardim do serido,RN,3
+jardim,MS,3
+ribeira,SP,3
+dom basilio,BA,3
+dom aquino,MT,3
+dois irmaos do buriti,MS,3
+reserva,PR,3
+cruzeiro do sul,AC,3
+cruzalia,SP,3
+cruz machado,PR,3
+nova erechim,SC,3
+nova cantu,PR,3
+nova monte verde,MT,3
+jaqueira,PE,3
+cururupu,MA,3
+curaca,BA,3
+ritapolis,MG,3
+riqueza,SC,3
+riolandia,SP,3
+rio fortuna,SC,3
+delfinopolis,MG,3
+rio de contas,BA,3
+rio claro,RJ,3
+sabino,SP,3
+sanclerlandia,GO,3
+coremas,PB,3
+saloa,PE,3
+nova canaa do norte,MT,3
+nova aurora,PR,3
+joao alfredo,PE,3
+nova alvorada do sul,MS,3
+rodelas,BA,3
+coruripe,AL,3
+rubim,MG,3
+cristalia,MG,3
+cristalandia,TO,3
+cristal,RS,3
+cristais,MG,3
+rio real,BA,3
+colonia castrolanda,PR,3
+conceicao do tocantins,TO,3
+conceicao do para,MG,3
+conceicao do jacuipe,BA,3
+sanharo,PE,3
+sangao,SC,3
+jose de freitas,PI,3
+joaquim tavora,PR,3
+joao ramalho,SP,3
+conceicao das alagoas,MG,3
+concordia do para,PA,3
+salto do ceu,MT,3
+corbelia,PR,3
+coracao de jesus,MG,3
+salgado filho,PR,3
+coronel joao sa,BA,3
+santa fe de goias,GO,3
+santa lucia,SP,3
+santa ines,BA,3
+santa helena,MA,3
+clevelandia,PR,3
+nova alvorada,RS,3
+colniza,MT,3
+colinas do tocantins,TO,3
+colinas,MA,3
+coelho neto,MA,3
+santa isabel do ivai,PR,3
+santa cruz da conceicao,SP,3
+conceicao da barra,ES,3
+coluna,MG,3
+colorado do oeste,RO,3
+colorado,RS,3
+catarina,CE,3
+santana do mundau,AL,3
+santana do manhuacu,MG,3
+jussara,GO,3
+juruena,MT,3
+neves paulista,SP,3
+santaluz,BA,3
+santa terezinha de itaipu,PR,3
+santa tereza do oeste,PR,3
+cedro de sao joao,SE,3
+cedral,MA,3
+santa rita de minas,MG,3
+cerro azul,PR,3
+santa rita d'oeste,SP,3
+santana,BA,3
+chapadinha,MA,3
+caraubas,RN,3
+carambei,PR,3
+carmo de minas,MG,3
+carlos chagas,MG,3
+carius,CE,3
+mundo novo,MS,3
+jundiai do sul,PR,3
+motuca,SP,3
+santo antonio da alegria,SP,3
+carire,CE,3
+carvalhopolis,MG,3
+carrancas,MG,3
+carneirinho,MG,3
+santana do cariri,CE,3
+castanheira,MT,3
+santana do araguaia,PA,3
+camutanga,PE,3
+candido sales,BA,3
+sao bernardo,MA,3
+sao bento,PB,3
+capela do alto,SP,3
+sao domingos,BA,3
+lagoinha,SP,3
+morro reuter,RS,3
+lagoa grande,PE,3
+lagoa dos gatos,PE,3
+santo antonio do sudoeste,PR,3
+capao do cipo,RS,3
+capitao poco,PA,3
+santo antonio do itambe,MG,3
+carbonita,MG,3
+caravelas,BA,3
+caldeirao grande,BA,3
+sao joao do triunfo,PR,3
+sao joao do manteninha,MG,3
+moreira sales,PR,3
+morada nova de minas,MG,3
+lajinha,MG,3
+sao joao d'alianca,GO,3
+campina da lagoa,PR,3
+sao joao batista do gloria,MG,3
+sao goncalo do para,MG,3
+campestre,MG,3
+sao joao de iracema,SP,3
+campos borges,RS,3
+sao francisco,SE,3
+sao goncalo do rio preto,MG,3
+sao francisco do conde,BA,3
+sao mateus do maranhao,MA,3
+sao ludgero,SC,3
+cabo verde,MG,3
+monsenhor tabosa,CE,3
+monte verde,MG,3
+lavras do sul,RS,3
+cachoeira de pajeu,MG,3
+sao luis do paraitinga,SP,3
+sao jose do turvo,RJ,3
+cacule,BA,3
+sao jose do cerrito,SC,3
+sao jose de uba,RJ,3
+caibi,SC,3
+sao jose de mipibu,RN,3
+sao jose da bela vista,SP,3
+caiana,MG,3
+belo vale,MG,3
+serranopolis,GO,3
+boa viagem,CE,3
+montalvania,MG,3
+liberdade,MG,3
+bom retiro do sul,RS,3
+sao valentim,RS,3
+sao sebastiao do maranhao,MG,3
+sao miguel do guapore,RO,3
+sao pedro dos ferros,MG,3
+sao pedro do ivai,PR,3
+sao pedro da uniao,MG,3
+sao miguel do tapuio,PI,3
+brasil novo,PA,3
+breu branco,PA,3
+sao miguel,RN,3
+batalha,AL,3
+barros cassal,RS,3
+sume,PB,3
+mombuca,SP,3
+lontras,SC,3
+lobato,PR,3
+soledade,PB,3
+sobradinho,RS,3
+belo campo,BA,3
+bela vista do paraiso,PR,3
+serrolandia,BA,3
+silveiras,SP,3
+bela vista,MS,3
+beberibe,CE,3
+setubinha,MG,3
+sertao,RS,3
+tanque novo,BA,3
+taguatinga,TO,3
+taguatinga,DF,3
+tabocas do brejo velho,BA,3
+barra do turvo,SP,3
+barra do mendes,BA,3
+barra do choca,BA,3
+mirinzal,MA,3
+mirandiba,PE,3
+lupercio,SP,3
+luminarias,MG,3
+luiziania,SP,3
+sucesso,CE,3
+barras,PI,3
+barra dos coqueiros,SE,3
+baturite,CE,3
+timbe do sul,SC,3
+teofilandia,BA,3
+tenente portela,RS,3
+ataleia,MG,3
+luzilandia,PI,3
+meleiro,SC,3
+mineiros do tiete,SP,3
+arvorezinha,RS,3
+azurita,MG,3
+aurora,CE,3
+taquarivai,SP,3
+augusto correa,PA,3
+balneario gaivota,SC,3
+bandeira,MG,3
+barra do bugres,MT,3
+balneario rincao,SC,3
+aracoiaba,CE,3
+araci,BA,3
+toropi,RS,3
+madre de deus de minas,MG,3
+machadinho d'oeste,RO,3
+tiros,MG,3
+aragarcas,GO,3
+tomazina,PR,3
+terra roxa,SP,3
+terra nova do norte,MT,3
+areiopolis,SP,3
+areias,SP,3
+areia branca dos assis,PR,3
+areia branca,RN,3
+arrozal,RJ,3
+arroio grande,RS,3
+andrelandia,MG,3
+anchieta,SC,3
+uniao de minas,MG,3
+major vieira,SC,3
+maioba,MA,3
+maximiliano de almeida,RS,3
+tuparetama,PE,3
+tupandi,RS,3
+tupancireta,RS,3
+angulo,PR,3
+ubaporanga,MG,3
+tucunduva,RS,3
+antonio prado de minas,MG,3
+trindade do sul,RS,3
+apodi,RN,3
+tres arroios,RS,3
+alta floresta d'oeste,RO,3
+alto taquari,MT,3
+alto santo,CE,3
+matipo,MG,3
+manga,MG,3
+manduri,SP,3
+urubici,SC,3
+urania,SP,3
+urai,PR,3
+upanema,RN,3
+umbauba,SE,3
+altonia,PR,3
+americano do brasil,GO,3
+amelia rodrigues,BA,3
+uchoa,SP,3
+ubajara,CE,3
+itamari,BA,3
+abadia dos dourados,MG,3
+xambioa,TO,3
+manoel viana,RS,3
+mari,PB,3
+marco,CE,3
+maria da fe,MG,3
+massaranduba,SC,3
+vila langaro,RS,3
+vila flores,RS,3
+vigia,PA,3
+aguas de santa barbara,SP,3
+vista alegre do alto,SP,3
+alambari,SP,3
+vianopolis,GO,3
+aguas vermelhas,MG,3
+parambu,CE,3
+ipueiras,CE,3
+ipubi,PE,3
+paraibano,MA,3
+itapora,MS,3
+itapitanga,BA,3
+itapissuma,PE,3
+papagaios,MG,3
+pantano grande,RS,3
+ita,SC,3
+paranacity,PR,3
+palmeira,SC,3
+parai,RS,3
+palmeiras de goias,GO,3
+irani,SC,3
+itacarambi,MG,3
+abare,BA,2
+abaiara,CE,2
+wenceslau braz,PR,2
+wanderley,BA,2
+zortea,SC,2
+xapuri,AC,2
+xavantina,SC,2
+vitoria do mearim,MA,2
+virgolandia,MG,2
+visconde de maua,RJ,2
+victor graeff,RS,2
+agua santa,RS,2
+martinho campos,MG,2
+martins,RN,2
+mascote,BA,2
+massape,CE,2
+maravilha,AL,2
+mariapolis,SP,2
+vila nelita,ES,2
+vila nova,PR,2
+aguia branca,ES,2
+ajuricaba,RS,2
+agua branca,PI,2
+agua clara,MS,2
+agua comprida,MG,2
+vicencia,PE,2
+vicentinopolis,GO,2
+magda,SP,2
+matelandia,PR,2
+materlandia,MG,2
+mato leitao,RS,2
+mato verde,MG,2
+mara rosa,GO,2
+maracana,SC,2
+alexandria,RN,2
+venturosa,PE,2
+vereda,BA,2
+varjao de minas,MG,2
+alfredo wagner,SC,2
+alhandra,PB,2
+alianca do tocantins,TO,2
+alpercata,MG,2
+maua da serra,PR,2
+medeiros,MG,2
+mata grande,AL,2
+mata roma,MA,2
+mairi,BA,2
+mambai,GO,2
+machacalis,MG,2
+mandirituba,PR,2
+alagoinha,PB,2
+varzea alegre,CE,2
+altamira do parana,PR,2
+altaneira,CE,2
+altinho,PE,2
+alto alegre,PR,2
+vargem,SP,2
+vargem alegre,MG,2
+urucurituba,AM,2
+alto horizonte,GO,2
+mae do rio,PA,2
+lupionopolis,PR,2
+luz,MG,2
+mercedes,PR,2
+meruoca,CE,2
+milagres,BA,2
+matoes do norte,MA,2
+matrincha,GO,2
+matutina,MG,2
+alto parana,PR,2
+alto rio novo,ES,2
+uruoca,CE,2
+uniao dos palmares,AL,2
+alvarenga,MG,2
+alvares florence,SP,2
+alvaro de carvalho,SP,2
+alvorada do norte,GO,2
+macambara,RS,2
+macaparana,PE,2
+alto caparao,MG,2
+alto garcas,MT,2
+urandi,BA,2
+urucuca,BA,2
+ametista do sul,RS,2
+anadia,AL,2
+turvolandia,MG,2
+tutoia,MA,2
+anastacio,MS,2
+amapora,PR,2
+amaraji,PE,2
+luiz alves,SC,2
+luiziana,PR,2
+luizlandia do oeste,MG,2
+lunardelli,PR,2
+lindoeste,PR,2
+miranorte,TO,2
+mirante do paranapanema,SP,2
+milagres,CE,2
+milha,CE,2
+ubata,BA,2
+tunas do parana,PR,2
+tuparendi,RS,2
+turvania,GO,2
+turvo,PR,2
+antonio cardoso,BA,2
+antonio carlos,SC,2
+antonio pereira,MG,2
+lourdes,SP,2
+leandro ferreira,MG,2
+mogi-mirim,SP,2
+mojui dos campos,PA,2
+moncoes,SP,2
+mondai,SC,2
+miraima,CE,2
+lucianopolis,SP,2
+luisburgo,MG,2
+aparecida de sao manuel,SP,2
+anitapolis,SC,2
+aquiraz,CE,2
+aracitaba,MG,2
+aracoiaba,PE,2
+araguapaz,GO,2
+limeira do oeste,MG,2
+montauri,RS,2
+arapei,SP,2
+apuiares,CE,2
+tracunhaem,PE,2
+trairi,CE,2
+arari,MA,2
+ararica,RS,2
+araripe,CE,2
+tobias barreto,SE,2
+tocos,RJ,2
+tomar do geru,SE,2
+aratuba,CE,2
+araponga,MG,2
+arembepe,BA,2
+arenapolis,MT,2
+monte carlo,SC,2
+monte formoso,MG,2
+monte gordo,BA,2
+monnerat,RJ,2
+armazem,SC,2
+tejupa,SP,2
+arraias,TO,2
+arroio do tigre,RS,2
+areia,PB,2
+arneiroz,CE,2
+aurora,SC,2
+avelino lopes,PI,2
+teixeira soares,PR,2
+tapejara,PR,2
+baianopolis,BA,2
+baldim,MG,2
+augusto pestana,RS,2
+aurea,RS,2
+montezuma,MG,2
+moreilandia,PE,2
+morpara,BA,2
+laranjal do jari,AP,2
+lavras da mangabeira,CE,2
+tapirai,SP,2
+tapiramuta,BA,2
+taquaracu de minas,MG,2
+bandeira do sul,MG,2
+bandeirantes do tocantins,TO,2
+bacuri,MA,2
+tamarana,PR,2
+tabapora,MT,2
+barbosa ferraz,PR,2
+barra,BA,2
+barra de guabiraba,PE,2
+barra de sao miguel,AL,2
+jussari,BA,2
+tabuleiro,MG,2
+tacaratu,PE,2
+taciba,SP,2
+solonopole,CE,2
+sonora,MS,2
+barracao,RS,2
+barro alto,BA,2
+barra de santa rosa,PB,2
+barra de santo antonio,AL,2
+sucupira do norte,MA,2
+sitio do quinto,BA,2
+bataypora,MS,2
+belem,AL,2
+belem do sao francisco,PE,2
+junqueiro,AL,2
+mundo novo,GO,2
+muniz freire,ES,2
+muquem do sao francisco,BA,2
+lagoa do carro,PE,2
+lagoa do ouro,PE,2
+lagoa nova,RN,2
+barrolandia,TO,2
+benevides,PA,2
+bento de abreu,SP,2
+silvianopolis,MG,2
+simolandia,GO,2
+sinimbu,RS,2
+serro,MG,2
+murutinga do sul,SP,2
+narandiba,SP,2
+juvenilia,MG,2
+kalore,PR,2
+ladainha,MG,2
+serra de sao bento,RN,2
+boa vista do gurupi,MA,2
+boca da mata,AL,2
+bocaiuva do sul,PR,2
+bias fortes,MG,2
+serra dourada,BA,2
+serrania,MG,2
+serranopolis do iguacu,PR,2
+serrita,PE,2
+bom jardim,PE,2
+bom jesus,SC,2
+senhora de oliveira,MG,2
+nazareno,MG,2
+nazario,GO,2
+jupi,PE,2
+juranda,PR,2
+juscimeira,MT,2
+sericita,MG,2
+seringueiras,RO,2
+serra azul de minas,MG,2
+bom jesus do tocantins,PA,2
+bodoco,PE,2
+seberi,RS,2
+senador firmino,MG,2
+senador guiomard,AC,2
+senador modestino goncalves,MG,2
+bonfinopolis,GO,2
+bonfinopolis de minas,MG,2
+boninal,BA,2
+bonito,BA,2
+bonito,PA,2
+jumirim,SP,2
+junco do serido,PB,2
+nonoai,RS,2
+nossa senhora da gloria,SE,2
+nossa senhora das gracas,PR,2
+nossa senhora de caravaggio,SC,2
+nossa senhora do o,PE,2
+nossa senhora do remedio,SP,2
+boqueirao do leao,RS,2
+bom jesus da serra,BA,2
+bom jesus das selvas,MA,2
+sarapui,SP,2
+satuba,AL,2
+satubinha,MA,2
+saude,BA,2
+sao tome,PR,2
+nova brasilandia d'oeste,RO,2
+nova campina,SP,2
+nova canaa,BA,2
+nova canaa paulista,SP,2
+nipoa,SP,2
+jucurucu,BA,2
+julio mesquita,SP,2
+sao vendelino,RS,2
+sao vicente,RN,2
+sao vicente ferrer,PE,2
+sape,PB,2
+sapeacu,BA,2
+sapopema,PR,2
+borrazopolis,PR,2
+nova esperanca do sul,RS,2
+jeronimo monteiro,ES,2
+jesupolis,GO,2
+joao camara,RN,2
+jatauba,PE,2
+botuvera,SC,2
+braco do rio,ES,2
+sao thome das letras,MG,2
+brasilandia de minas,MG,2
+brazabrantes,GO,2
+sao pedro do turvo,SP,2
+sao roque de minas,MG,2
+sao sebastiao da boa vista,PA,2
+bras pires,MG,2
+jequia da praia,AL,2
+jequitai,MG,2
+jequitiba,MG,2
+nova itaberaba,SC,2
+nova mamore,RO,2
+nova olimpia,MT,2
+nova cruz,RN,2
+sao miguel dos campos,AL,2
+sao paulo das missoes,RS,2
+sao paulo do potengi,RN,2
+sao pedro de alcantara,SC,2
+buriti dos lopes,PI,2
+buritirama,BA,2
+buritis,RO,2
+buritizal,SP,2
+sao martinho,SC,2
+sao miguel do gostoso,RN,2
+cabeceira grande,MG,2
+jari,RS,2
+nova palma,RS,2
+buenos aires,PE,2
+sao luis do curu,CE,2
+sao luis do quitunde,AL,2
+cachoeira da prata,MG,2
+cachoeira do campo,MG,2
+cachoeira dourada,GO,2
+cafeara,PR,2
+sao jose do rio claro,MT,2
+sao jose dos quatro marcos,MT,2
+sao jose da vitoria,BA,2
+caiua,SP,2
+novo barreiro,RS,2
+jaraguari,MS,2
+jardim,CE,2
+jardim alegre,PR,2
+sao jose do barreiro,SP,2
+sao jose do belmonte,PE,2
+sao jose do goiabal,MG,2
+sao jose do hortencio,RS,2
+california,PR,2
+caibate,RS,2
+sao jorge do patrocinio,PR,2
+sao jose da coroa grande,PE,2
+sao jose da laje,AL,2
+sao joao do ivai,PR,2
+sao joao do manhuacu,MG,2
+cambira,PR,2
+camocim de sao felix,PE,2
+jacigua,ES,2
+jacinto,MG,2
+novo oriente do piaui,PI,2
+sao joao do oriente,MG,2
+sao joao do sul,SC,2
+campestre da serra,RS,2
+campestre do maranhao,MA,2
+campina das missoes,RS,2
+campina do monte alegre,SP,2
+campinapolis,MT,2
+sao joao da mata,MG,2
+sao joao das missoes,MG,2
+sao joao de pirabas,PA,2
+campanario,MG,2
+sao goncalo do abaete,MG,2
+sao francisco,SP,2
+campo novo,RS,2
+campo alegre,SC,2
+campo alegre de goias,GO,2
+jaguaquara,BA,2
+ocara,CE,2
+oeiras do para,PA,2
+olho d'agua das cunhas,MA,2
+olho d'agua das flores,AL,2
+jaguaruna,SC,2
+sao francisco de assis,RS,2
+sao francisco de paula,MG,2
+sao francisco do guapore,RO,2
+sao domingos,SC,2
+sao domingos das dores,MG,2
+candido rodrigues,SP,2
+canhotinho,PE,2
+sao domingos do maranhao,MA,2
+oros,CE,2
+novo repartimento,PA,2
+jabora,SC,2
+jaboti,PR,2
+jaci,SP,2
+sao felipe,BA,2
+cantagalo,MG,2
+cantagalo,PR,2
+capao da porteira,RS,2
+sao bras do suacui,MG,2
+capela,SE,2
+capela de santana,RS,2
+capetinga,MG,2
+capinzal do norte,MA,2
+oliveira dos brejinhos,BA,2
+itau,RN,2
+itirapina,SP,2
+itororo,BA,2
+itueta,MG,2
+iuna,ES,2
+ivai,PR,2
+caninde de sao francisco,SE,2
+canitar,SP,2
+sao bento,MA,2
+santo antonio do palma,RS,2
+caputira,MG,2
+caraiba,PE,2
+santo antonio do pinhal,SP,2
+santo eduardo,RJ,2
+careacu,MG,2
+itapicuru,BA,2
+itapirapua,GO,2
+itapirapua paulista,SP,2
+itaporanga,PB,2
+itaquirai,MS,2
+itaquitinga,PE,2
+itatiaiucu,MG,2
+santo antonio do grama,MG,2
+caririacu,CE,2
+carlinda,MT,2
+carmopolis,SE,2
+carnaubais,RN,2
+carnaubal,CE,2
+carolina,MA,2
+carutapera,MA,2
+carinhanha,BA,2
+cariri do tocantins,TO,2
+carmo do rio verde,GO,2
+ouro verde de minas,MG,2
+itamogi,MG,2
+itaoca,ES,2
+itapetim,PE,2
+pacoti,CE,2
+santana do serido,RN,2
+santana dos montes,MG,2
+santa teresinha,BA,2
+castro alves,BA,2
+catu de abrantes,BA,2
+ceara-mirim,RN,2
+celina,ES,2
+castelo do piaui,PI,2
+santana da boa vista,RS,2
+cerro grande do sul,RS,2
+caturama,BA,2
+cavalcante,GO,2
+palmeiras,BA,2
+palmeirinha,PR,2
+itaju,SP,2
+itambaraca,PR,2
+itagi,BA,2
+itagiba,BA,2
+pains,MG,2
+paiva,MG,2
+santa rita do ibitipoca,MG,2
+santa rosa de lima,SC,2
+santa maria da boa vista,PE,2
+santa maria da serra,SP,2
+chacara,MG,2
+chale,MG,2
+chapada do norte,MG,2
+celso ramos,SC,2
+iramaia,BA,2
+itaguacu,GO,2
+itaguaje,PR,2
+itaguaru,GO,2
+itabaianinha,SE,2
+itabatan,BA,2
+santa maria do para,PA,2
+santa maria do suacui,MG,2
+santa mercedes,SP,2
+santa monica,PR,2
+santa izabel do oeste,PR,2
+charrua,RS,2
+chaveslandia,MG,2
+paraiso do norte,PR,2
+parana,TO,2
+panelas,PE,2
+irara,BA,2
+iraucuba,CE,2
+irupi,ES,2
+ipora,PR,2
+santa luzia,MA,2
+santa margarida,MG,2
+santa ernestina,SP,2
+santa helena de minas,MG,2
+santa clara do sul,RS,2
+santa cruz,PE,2
+colmeia,TO,2
+colonia leopoldina,AL,2
+conceicao,PB,2
+santa cruz de goias,GO,2
+santa cruz de salinas,MG,2
+santa cruz do prata,MG,2
+colonia jordaozinho,PR,2
+conde,BA,2
+congonhinhas,PR,2
+ipixuna do para,PA,2
+inhapi,AL,2
+paranapua,SP,2
+paranatinga,MT,2
+iracema,CE,2
+irai,RS,2
+irai de minas,MG,2
+ipe,RS,2
+conceicao da feira,BA,2
+santa barbara do sul,RS,2
+salto da divisa,MG,2
+coqueiro baixo,RS,2
+ipaporanga,CE,2
+inaja,PE,2
+paripiranga,BA,2
+passa tres,RJ,2
+ipigua,SP,2
+ipira,SC,2
+ipiranga,PR,2
+coroaci,MG,2
+coroados,SP,2
+coronel macedo,SP,2
+salmourao,SP,2
+correntina,BA,2
+cortes,PE,2
+corumba de goias,GO,2
+indianopolis,MG,2
+passos maia,SC,2
+pastos bons,MA,2
+pato bragado,PR,2
+patrocinio do muriae,MG,2
+patrocinio paulista,SP,2
+inhauma,MG,2
+inimutaba,MG,2
+rubiacea,SP,2
+roca sales,RS,2
+costa marques,RO,2
+cotriguacu,MT,2
+couto de magalhaes,TO,2
+coxilha,RS,2
+rodeio bonito,RS,2
+rodeiro,MG,2
+rodolfo fernandes,RN,2
+romaria,MG,2
+roncador,PR,2
+rondon,PR,2
+crisolita,MG,2
+crissiumal,RS,2
+cristiano otoni,MG,2
+corumbatai,SP,2
+cruzeiro da fortaleza,MG,2
+paudalho,PE,2
+inaja,PR,2
+inconfidentes,MG,2
+rio tinto,PB,2
+cumari,GO,2
+cumaru,PE,2
+cristopolis,BA,2
+curuca,PA,2
+damianopolis,GO,2
+pedra branca,CE,2
+igreja nova,AL,2
+iguai,BA,2
+imbau,PR,2
+imbe de minas,MG,2
+dario meira,BA,2
+david canabarro,RS,2
+cubati,PB,2
+rio formoso,PE,2
+rio das antas,SC,2
+rio do antonio,BA,2
+dionisio,MG,2
+divisa alegre,MG,2
+denise,MT,2
+deodapolis,MS,2
+ibicare,SC,2
+pedras de fogo,PB,2
+pedregulho,SP,2
+ichu,BA,2
+ielmo marinho,RN,2
+igaci,AL,2
+ibirataia,BA,2
+paulo jacinto,AL,2
+paulo lopes,SC,2
+ribeirao vermelho,MG,2
+ribeiraozinho,MT,2
+rifaina,SP,2
+riacho dos machados,MG,2
+dom joaquim,MG,2
+diogo de vasconcelos,MG,2
+penaforte,CE,2
+pendencias,RN,2
+pentecoste,CE,2
+icarai de minas,MG,2
+ibiassuce,BA,2
+ribeirao branco,SP,2
+domiciano ribeiro,GO,2
+dona euzebia,MG,2
+dona francisca,RS,2
+dormentes,PE,2
+dobrada,SP,2
+reserva do cabacal,MT,2
+riachinho,MG,2
+riacho das almas,PE,2
+rechan,SP,2
+doverlandia,GO,2
+durande,MG,2
+echapora,SP,2
+dom vicoso,MG,2
+periquito,MG,2
+peritiba,SC,2
+perola,PR,2
+perola d'oeste,PR,2
+perpetuo socorro,MG,2
+pedro ii,PI,2
+ibipitanga,BA,2
+ibiraiaras,RS,2
+redentora,RS,2
+elisio medrado,BA,2
+engenheiro passos,RJ,2
+quixelo,CE,2
+rancho alegre,PR,2
+rancho queimado,SC,2
+raposo,RJ,2
+espigao,SP,2
+espigao alto do iguacu,PR,2
+espirito santo do turvo,SP,2
+engenheiro beltrao,PR,2
+hidrolina,GO,2
+piata,BA,2
+piau,MG,2
+queluz,SP,2
+quevedos,RS,2
+quijingue,BA,2
+quitandinha,PR,2
+putinga,RS,2
+estrela do indaia,MG,2
+extremoz,RN,2
+fatima,BA,2
+fazenda vilanova,RS,2
+pimenta,MG,2
+pimenteiras,PI,2
+pindai,BA,2
+iacri,SP,2
+guidoval,MG,2
+ibateguara,AL,2
+ibiaca,RS,2
+feliz deserto,AL,2
+protasio alves,RS,2
+presidente alves,SP,2
+ferros,MG,2
+figueiropolis d'oeste,MT,2
+flor da serra do sul,PR,2
+florai,PR,2
+presidente kennedy,ES,2
+presidente kubitschek,MG,2
+presidente medici,RO,2
+picui,PB,2
+herval,RS,2
+guarara,MG,2
+poxoreu,MT,2
+formoso,MG,2
+floreal,SP,2
+porto trombetas,PA,2
+potengi,CE,2
+potim,SP,2
+portelandia,GO,2
+francisco dumont,MG,2
+frecheirinha,CE,2
+formigueiro,RS,2
+porto amazonas,PR,2
+porto calvo,AL,2
+porto esperidiao,MT,2
+porto firme,MG,2
+porto franco,MA,2
+guaraci,PR,2
+guaraci,SP,2
+guaraciaba,MG,2
+pintadas,BA,2
+piracuruca,PI,2
+pindoba,AL,2
+pindorama,SP,2
+pindorama do tocantins,TO,2
+ponto dos volantes,MG,2
+porangaba,SP,2
+portalegre,RN,2
+fruta de leite,MG,2
+guarani das missoes,RS,2
+guamare,RN,2
+guaratinga,BA,2
+guarda-mor,MG,2
+guariroba,SP,2
+pontalinda,SP,2
+planura,MG,2
+gaucha do norte,MT,2
+gaviao peixoto,SP,2
+frei martinho,PB,2
+pocoes,BA,2
+glicerio,RJ,2
+glicerio,SP,2
+gloria do goita,PE,2
+glorinha,RS,2
+goiabeira,MG,2
+grandes rios,PR,2
+pirauba,MG,2
+piripa,BA,2
+placas,PA,2
+goianorte,TO,2
+getulina,SP,2
+governador lindenberg,ES,2
+zacarias,SP,2
+abaira,BA,2
+afranio,PE,2
+agronomica,SC,2
+agua branca,PB,2
+mariluz,PR,2
+marinopolis,SP,2
+maragogipe,BA,2
+abrantes,BA,2
+acaiaca,MG,2
+acegua,RS,2
+wenceslau guimaraes,BA,2
+werneck,RJ,2
+wagner,BA,1
+acari,RN,1
+acajutiba,BA,1
+abadiania,GO,1
+marilena,PR,1
+marilandia do sul,PR,1
+marilac,MG,1
+mariental,PR,1
+maribondo,AL,1
+virginia,MG,1
+vitoria das missoes,RS,1
+vitoria,PR,1
+agua branca,AL,1
+agrolandia,SC,1
+agrestina,PE,1
+vieiras,MG,1
+marques de souza,RS,1
+martinesia,MG,1
+mata,RS,1
+maranhaozinho,MA,1
+marcelino vieira,RN,1
+marcos parente,PI,1
+marechal deodoro,AL,1
+manoel urbano,AC,1
+mansidao,BA,1
+mariano moro,RS,1
+vila bela da santissima trindade,MT,1
+vila flor,RN,1
+vila nova do sul,RS,1
+vila pereira,MG,1
+vila reis,PR,1
+gloria de dourados,MS,1
+godoy moreira,PR,1
+pium,TO,1
+gramado xavier,RS,1
+goiandira,GO,1
+piratini,RS,1
+pires ferreira,CE,1
+pirpirituba,PB,1
+pitanga de estrada,PB,1
+pirai do norte,BA,1
+groairas,CE,1
+grupiara,MG,1
+guabiju,RS,1
+guairaca,PR,1
+guaiuba,CE,1
+governador dix-sept rosado,RN,1
+pontao,RS,1
+ponte alta do norte,SC,1
+pocao,PE,1
+garruchos,RS,1
+general camara,RS,1
+general maynard,SE,1
+frei lagonegro,MG,1
+pocao de pedras,MA,1
+poco de pedra,RN,1
+poco redondo,SE,1
+pocoes de paineiras,MG,1
+polo petroquimico de triunfo,RS,1
+pitimbu,PB,1
+gilbues,PI,1
+girau do ponciano,AL,1
+glaura,MG,1
+galinhos,RN,1
+galvao,SC,1
+foz do jordao,PR,1
+pirajuba,MG,1
+pirambu,SE,1
+pirapemas,MA,1
+pirapo,PR,1
+guape,MG,1
+guapirama,PR,1
+guara,DF,1
+guaraciaba,SC,1
+guarapua,SP,1
+guamiranga,PR,1
+guassusse,CE,1
+fragosos,SC,1
+pontalina,GO,1
+pinheiros,SP,1
+pinhotiba,MG,1
+pinto bandeira,RS,1
+pio ix,PI,1
+pio xii,MA,1
+piquerobi,SP,1
+piracema,MG,1
+ponto novo,BA,1
+populina,SP,1
+porteiras,CE,1
+portela,RJ,1
+pombos,PE,1
+frei rogerio,SC,1
+frutuoso gomes,RN,1
+gabriel monteiro,SP,1
+galia,SP,1
+flores,PE,1
+porto rico,PR,1
+porto acre,AC,1
+francisco dantas,RN,1
+francisco santos,PI,1
+frei gaspar,MG,1
+fontoura xavier,RS,1
+porto alegre do norte,MT,1
+porto de pedras,AL,1
+porto dos gauchos,MT,1
+porto estrela,MT,1
+porto grande,AP,1
+pontes gestal,SP,1
+ponto belo,ES,1
+ponto do marambaia,MG,1
+guatapara,SP,1
+pranchita,PR,1
+prata,PB,1
+porto lucena,RS,1
+porto murtinho,MS,1
+flores de goias,GO,1
+floresta do araguaia,PA,1
+florida,PR,1
+florinia,SP,1
+fonseca,MG,1
+fenix,PR,1
+formosa da serra negra,MA,1
+formosa do oeste,PR,1
+formoso,GO,1
+fortaleza dos valos,RS,1
+fortim,CE,1
+flores,CE,1
+pouso novo,RS,1
+pindoretama,CE,1
+pingo-d'agua,MG,1
+pinhal da serra,RS,1
+pinhao,SE,1
+picarras,SC,1
+guimaraes,MA,1
+guinda,MG,1
+guiricema,MG,1
+guzolandia,SP,1
+heliopolis,BA,1
+herveiras,RS,1
+guaraquecaba,PR,1
+pilar,PB,1
+praia grande,ES,1
+praia norte,TO,1
+princesa isabel,PB,1
+progresso,RS,1
+prudencio thomaz,MS,1
+pugmil,TO,1
+pratapolis,MG,1
+fernao,SP,1
+ferreiros,PE,1
+filadelfia,BA,1
+flora rica,SP,1
+florania,RN,1
+presidente castello branco,SC,1
+presidente janio quadros,BA,1
+presidente juscelino,MA,1
+presidente lucena,RS,1
+presidente medici,MA,1
+presidente nereu,SC,1
+felicio dos santos,MG,1
+felipe guerra,RN,1
+pescador,MG,1
+hulha negra,RS,1
+humberto de campos,MA,1
+humildes,BA,1
+guia lopes da laguna,MS,1
+ibarama,RS,1
+ibema,PR,1
+ibertioga,MG,1
+ibiajara,BA,1
+felisburgo,MG,1
+felixlandia,MG,1
+feliz natal,MT,1
+euclides da cunha paulista,SP,1
+eugenio de castro,RS,1
+purilandia,RJ,1
+estevao de araujo,MG,1
+estiva,MG,1
+estrela d oeste,SP,1
+estrela d'oeste,SP,1
+estrela do sul,MG,1
+estrela velha,RS,1
+esmeralda,RS,1
+puxinana,PB,1
+quatituba,MG,1
+quatro pontes,PR,1
+ewbank da camara,MG,1
+fagundes,PB,1
+farol,PR,1
+fatima,TO,1
+faxinalzinho,RS,1
+piacabucu,AL,1
+piacatu,SP,1
+piacu,ES,1
+pianco,PB,1
+piao,RJ,1
+picada cafe,RS,1
+picarra,PA,1
+pequi,MG,1
+pequizeiro,TO,1
+pereiras,SP,1
+peri mirim,MA,1
+engenheiro navarro,MG,1
+querencia do norte,PR,1
+quilometro 14 do mutum,ES,1
+quipapa,PE,1
+pureza,RJ,1
+doutor camargo,PR,1
+doutor mauricio cardoso,RS,1
+entre folhas,MG,1
+epitaciolandia,AC,1
+erebango,RS,1
+erere,CE,1
+erico cardoso,BA,1
+erval grande,RS,1
+rainha do mar,RS,1
+rancho alegre d'oeste,PR,1
+ravena,MG,1
+queiroz,SP,1
+queixada,MG,1
+esperantina,TO,1
+ibiara,PB,1
+hidrolandia,GO,1
+redencao da serra,SP,1
+perobal,PR,1
+perola independente,PR,1
+pedro gomes,MS,1
+ibicuitinga,CE,1
+ibipeba,BA,1
+ibiracatu,MG,1
+ibiracu,ES,1
+ibiraja,BA,1
+redencao do gurgueia,PI,1
+remigio,PB,1
+quixada,PE,1
+elisiario,SP,1
+embauba,SP,1
+emilianopolis,SP,1
+engenheiro balduino,SP,1
+ribeirao cascalheira,MT,1
+dona emma,SC,1
+dores de guanhaes,MG,1
+douradina,PR,1
+dourado,CE,1
+divisa nova,MG,1
+doce grande,PR,1
+reserva do iguacu,PR,1
+ressaquinha,MG,1
+retirolandia,BA,1
+riachao das neves,BA,1
+riacho da cruz,RN,1
+doutor ulysses,PR,1
+duas barras,RJ,1
+duere,TO,1
+eldorado,MS,1
+dom macedo costa,BA,1
+dias d avila,BA,1
+riachuelo,SE,1
+ribas do rio pardo,MS,1
+iaras,SP,1
+pedro velho,RN,1
+peixe,TO,1
+penedo,RJ,1
+pedra menina,MG,1
+pedra preta,RN,1
+ibitiara,BA,1
+ibitioca,RJ,1
+ibitira,BA,1
+ibitita,BA,1
+ibitiuva,SP,1
+ribeira do amparo,BA,1
+divino de sao lourenco,ES,1
+divinopolis de goias,GO,1
+divinopolis do tocantins,TO,1
+pedranopolis,SP,1
+pedrao,BA,1
+pedras altas,RS,1
+igapora,BA,1
+igarape-acu,PA,1
+igarape-miri,PA,1
+ibirapua,BA,1
+ribeiro junqueira,MG,1
+ribeiropolis,SE,1
+rincao,SP,1
+riacho de santo antonio,PB,1
+dois riachos,AL,1
+dom cavati,MG,1
+rio dos indios,RS,1
+rio espera,MG,1
+rio grande do piaui,PI,1
+rio maria,PA,1
+rio negro,MS,1
+desembargador otoni,MG,1
+desterro,PB,1
+desterro de entre rios,MG,1
+desterro do melo,MG,1
+dezesseis de novembro,RS,1
+diamante d'oeste,PR,1
+curral de cima,PB,1
+curralinho,PA,1
+diorama,GO,1
+divinesia,MG,1
+divino das laranjeiras,MG,1
+croata,CE,1
+curvelandia,MT,1
+pavao,MG,1
+pedra branca,PB,1
+pedra do indaia,MG,1
+pedra lavrada,PB,1
+pau brasil,BA,1
+iguaracu,PR,1
+iguatu,PR,1
+ilha dos valadares,PR,1
+icaraima,PR,1
+icatu,MA,1
+ilicinea,MG,1
+datas,MG,1
+delfim moreira,MG,1
+demerval lobao,PI,1
+paula freitas,PR,1
+paulino neves,MA,1
+paulista,PB,1
+paulistania,SP,1
+passagem franca,MA,1
+passira,PE,1
+passo de camaragibe,AL,1
+independencia,CE,1
+cravolandia,BA,1
+rio rufino,SC,1
+rio verde,PR,1
+rio doce,MG,1
+rio dos cedros,SC,1
+cuite velho,MG,1
+cujubim,RO,1
+cupira,PE,1
+cotegipe,BA,1
+cotipora,RS,1
+coronel martins,SC,1
+coronel murta,MG,1
+coronel pacheco,MG,1
+romelandia,SC,1
+cristinapolis,SE,1
+corumbatai do sul,PR,1
+crominia,GO,1
+crucilandia,MG,1
+cruzeiro do iguacu,PR,1
+igaratinga,MG,1
+igrapiuna,BA,1
+pau d'arco,AL,1
+pau d'arco,PA,1
+paula candido,MG,1
+coreau,CE,1
+corguinho,MS,1
+rosario,MA,1
+rosario do ivai,PR,1
+indiaroba,SE,1
+inga,PB,1
+ingai,MG,1
+ilha grande,PI,1
+patis,MG,1
+pardinho,SP,1
+pareci novo,RS,1
+inhuma,PI,1
+rubelita,MG,1
+rubineia,SP,1
+sabaudia,PR,1
+riversul,SP,1
+sandolandia,TO,1
+sanga puita,MS,1
+saboeiro,CE,1
+coronel domingos soares,PR,1
+coronel freitas,SC,1
+coronel joao pessoa,RN,1
+conrado,RJ,1
+conselheiro mairinck,PR,1
+sacra familia do tingua,RJ,1
+salinas da margarida,BA,1
+salobro,BA,1
+coronel sapucaia,MS,1
+corrego danta,MG,1
+corrego do ouro,RJ,1
+corrego fundo,MG,1
+correntes,PE,1
+coqueiros do sul,RS,1
+coracao de maria,BA,1
+inocencia,MS,1
+iomere,SC,1
+ipaumirim,CE,1
+paripueira,AL,1
+parisi,SP,1
+parnarama,MA,1
+passa tempo,MG,1
+passagem,PB,1
+ipiranga,RS,1
+cordeiros,BA,1
+salto do itarare,PR,1
+salto grande,SP,1
+salvador do sul,RS,1
+sambaiba,MA,1
+ipiranga do sul,RS,1
+paranapoema,PR,1
+paranhos,MS,1
+ipueira,RN,1
+ipuiuna,MG,1
+ipupiara,BA,1
+conquista d'oeste,MT,1
+conceicao da ibitipoca,MG,1
+santa amelia,PR,1
+santa barbara do para,PA,1
+santa brigida,BA,1
+santa cecilia,PB,1
+santa cecilia do pavao,PR,1
+santa clara d'oeste,SP,1
+constantina,RS,1
+contenda,PR,1
+colinas,RS,1
+cidelandia,MA,1
+cipo,BA,1
+combinado,TO,1
+comercinho,MG,1
+cocalzinho de goias,GO,1
+cocos,BA,1
+santa cruz do piaui,PI,1
+santa cruz do timbo,SC,1
+conceicao do almeida,BA,1
+conceicao do caninde,PI,1
+conceicao do formoso,MG,1
+condeuba,BA,1
+confins,MG,1
+ipiranga de goias,GO,1
+ipiranga do norte,MT,1
+santa luzia do norte,AL,1
+santa luzia do parua,MA,1
+santa margarida,PR,1
+santa maria,DF,1
+santa maria,RJ,1
+santa maria,RN,1
+cipo-guacu,SP,1
+ciriaco,RS,1
+claraval,MG,1
+claro dos pocoes,MG,1
+coari,AM,1
+cocais,MG,1
+santa fe de minas,MG,1
+santa filomena,PE,1
+coimbra,MG,1
+coite do noia,AL,1
+chaval,CE,1
+chiapetta,RS,1
+chorozinho,CE,1
+chorrocho,BA,1
+ipecaeta,BA,1
+paraiso,SC,1
+paraiso das aguas,MS,1
+paraiso do sul,RS,1
+paraju,ES,1
+pancas,ES,1
+iretama,PR,1
+isaias coelho,PI,1
+itaara,RS,1
+cerro negro,SC,1
+santa leopoldina,ES,1
+santa lucia,PR,1
+chapadao do lageado,SC,1
+palmeira d oeste,SP,1
+itabi,SE,1
+itabirinha,MG,1
+itacoatiara,AM,1
+irape,SP,1
+itagimirim,BA,1
+itaguacu da bahia,BA,1
+itaguara,MG,1
+itaguari,GO,1
+itaicaba,CE,1
+centenario,TO,1
+santa maria do herval,RS,1
+santa maria do salto,MG,1
+santa quiteria do maranhao,MA,1
+santa isabel do rio preto,RJ,1
+cerro grande,RS,1
+palminopolis,GO,1
+palmital,PR,1
+palmital de minas,MG,1
+palmopolis,MG,1
+paial,SC,1
+paineiras,MG,1
+itaju do colonia,BA,1
+itacurussa,RJ,1
+santa rita da floresta,RJ,1
+santa rita de jacutinga,MG,1
+santa rita do itueto,MG,1
+santa rosa do sul,SC,1
+cezarina,GO,1
+cha de alegria,PE,1
+cha grande,PE,1
+santa salete,SP,1
+caxambu do sul,SC,1
+caxingo,PI,1
+cedro,CE,1
+cedro do abaete,MG,1
+ceilandia,DF,1
+santa terezinha,PE,1
+santa terezinha,SC,1
+santana,PR,1
+santa rita,MA,1
+central,BA,1
+central de santa helena,MG,1
+centralina,MG,1
+centro novo do maranhao,MA,1
+cerejeiras,RO,1
+cerrito,RS,1
+santana do capivari,MG,1
+santana do deserto,MG,1
+palhano,CE,1
+palmares paulista,SP,1
+ouro verde do oeste,PR,1
+itamira,BA,1
+itanhanga,MT,1
+itanhem,BA,1
+itaoca,SP,1
+itaparica,BA,1
+itape,BA,1
+itambe,PR,1
+ouvidor,GO,1
+santana do ipanema,AL,1
+santana do itarare,PR,1
+santana do sobrado,BA,1
+santo antonio do aventureiro,MG,1
+santo antonio do caiua,PR,1
+santo antonio do canaa,ES,1
+santo antonio do leste,MT,1
+carmesia,MG,1
+carnaiba do sertao,BA,1
+carnauba dos dantas,RN,1
+santo amaro das brotas,SE,1
+santo andre,PB,1
+santo antonio,RN,1
+santana de pirapama,MG,1
+cascalho rico,MG,1
+caseiros,RS,1
+cassia dos coqueiros,SP,1
+castanheiras,RO,1
+carmolandia,TO,1
+santo antonio das queimadas,PE,1
+santo antonio de goias,GO,1
+caridade,CE,1
+capitao,RS,1
+pacotuba,ES,1
+pacuja,CE,1
+padre carvalho,MG,1
+padre gonzales,RS,1
+padre paraiso,MG,1
+osvaldo kroeff,RS,1
+itapiuna,CE,1
+itapage,CE,1
+itarema,CE,1
+capitao andrade,MG,1
+capitao eneas,MG,1
+santo antonio do aracangua,SP,1
+sao bentinho,PB,1
+sao bento abade,MG,1
+sao bernardino,SC,1
+santo antonio do leverger,MT,1
+capivari do sul,RS,1
+capoeiras,PE,1
+caracol,MS,1
+caraibas,BA,1
+caparao,MG,1
+santo antonio do planalto,RS,1
+santo antonio do rio abaixo,MG,1
+santo antonio do taua,PA,1
+santo antonio dos campos,MG,1
+santo expedito,SP,1
+santo expedito do sul,RS,1
+santo hipolito,MG,1
+capela do alto alegre,BA,1
+capela nova,MG,1
+capim branco,MG,1
+capistrano,CE,1
+ourem,PA,1
+ourizona,PR,1
+ouro,SC,1
+ouro verde de goias,GO,1
+itaueira,PI,1
+itiquira,MT,1
+itaporanga d'ajuda,SE,1
+itupiranga,PA,1
+itutinga,MG,1
+sao benedito,MG,1
+sao benedito do rio preto,MA,1
+sao benedito do sul,PE,1
+sao felix do araguaia,MT,1
+sao felix do coribe,BA,1
+sao fernando,RN,1
+sao bonifacio,SC,1
+cantanhede,MA,1
+canto do buriti,PI,1
+canudos,BA,1
+candeias do jamari,RO,1
+sao bras,AL,1
+sao carlos do ivai,PR,1
+sao clemente,PR,1
+sao cristovao do sul,SC,1
+sao desiderio,BA,1
+sao domingos,MG,1
+sao domingos,PE,1
+santo inacio,PR,1
+candido mendes,MA,1
+candoi,PR,1
+itatiba do sul,RS,1
+onda verde,SP,1
+orizania,MG,1
+orobo,PE,1
+jaboticatubas,MG,1
+jacarau,PB,1
+jacareacanga,PA,1
+jacuipe,BA,1
+jacuizinho,RS,1
+jacutinga,RS,1
+jaguapita,PR,1
+sao domingos do sul,RS,1
+sao felix,BA,1
+sao felix de minas,MG,1
+jaguaracu,MG,1
+ivora,RS,1
+oiapoque,AP,1
+olaria,MG,1
+oleo,SP,1
+olhos d'agua,MG,1
+novo cabrais,RS,1
+jaguaribara,CE,1
+jamaica,SP,1
+jamapara,RJ,1
+campo grande do piaui,PI,1
+sao francisco do brejao,MA,1
+sao francisco do gloria,MG,1
+sao francisco do humaita,MG,1
+sao domingos do araguaia,PA,1
+candido godoi,RS,1
+campo azul,MG,1
+campo bonito,PR,1
+campo do brito,SE,1
+campo do tenente,PR,1
+campo florido,MG,1
+sao goncalo do rio das pedras,MG,1
+sao joao,PE,1
+sao francisco,PB,1
+campo magro,PR,1
+campo alegre,AL,1
+campos verdes,GO,1
+canaa,MG,1
+canapi,AL,1
+canapolis,BA,1
+canarana,BA,1
+candeal,BA,1
+calcado,PE,1
+sao joao do paraiso,MA,1
+sao joao do paraiso,RJ,1
+sao joao do sabugi,RN,1
+sao joao do sobrado,ES,1
+sao joao batista,MA,1
+campinacu,GO,1
+sao joao da parauna,GO,1
+sao joao da ponte,MG,1
+sao joao da urtiga,RS,1
+sao joao de petropolis,ES,1
+sao geraldo da piedade,MG,1
+sao geraldo do baguari,MG,1
+campo alegre de lourdes,BA,1
+campo alegre de minas,MG,1
+campo alegre do fidalgo,PI,1
+cambara do sul,RS,1
+cambiasca,RJ,1
+cajuri,MG,1
+jampruca,MG,1
+novo horizonte,SC,1
+novo itacolomi,PR,1
+novo jardim,TO,1
+novo lino,AL,1
+novo machado,RS,1
+novo mundo,MT,1
+novo oriente de minas,MG,1
+novo planalto,GO,1
+jandaira,RN,1
+janduis,RN,1
+japaraiba,MG,1
+japaratuba,SE,1
+cacimbinhas,AL,1
+sao jose do campestre,RN,1
+sao jose do divino,MG,1
+sao jose do divino,PI,1
+caldas brandao,PB,1
+caldas do jorro,BA,1
+caldeirao grande do piaui,PI,1
+calmon,SC,1
+camacho,MG,1
+sao joaquim do monte,PE,1
+sao jorge,RS,1
+sao jorge d'oeste,PR,1
+sao jorge do ivai,PR,1
+sao jorge do oeste,PR,1
+sao jose da boa vista,PR,1
+sao joao do itaperiu,SC,1
+cairu,BA,1
+cajapio,MA,1
+cajari,MA,1
+cajueiro,AL,1
+japi,RN,1
+japoata,SE,1
+jaguarembe,RJ,1
+nova timboteua,PA,1
+nova ubirata,MT,1
+nova vicosa,BA,1
+novais,SP,1
+novo alegre,TO,1
+novo brasil,ES,1
+nova olinda,TO,1
+jardim abc de goias,GO,1
+jardim de piranhas,RN,1
+sao luiz do norte,GO,1
+sao mamede,PB,1
+sao jose do inhacora,RS,1
+cachoeira do brumado,MG,1
+cachoeira dourada,MG,1
+caem,BA,1
+caetanos,BA,1
+caetes,PE,1
+cacaulandia,RO,1
+sao jose do piaui,PI,1
+sao jose do ribeirao,RJ,1
+sao jose do serido,RN,1
+sao jose do xingu,MT,1
+sao jose dos cordeiros,PB,1
+sao jose da tapera,AL,1
+caicara do norte,RN,1
+cabixi,RO,1
+jardim olinda,PR,1
+jandaia,GO,1
+jandaira,BA,1
+nova padua,RS,1
+nova redencao,BA,1
+nova resende,MG,1
+nova roma,GO,1
+nova roma do sul,RS,1
+nova santa barbara,PR,1
+nova santa rita,PI,1
+nova guataporanga,SP,1
+jatoba,MA,1
+jaua,BA,1
+jaupaci,GO,1
+sao lourenco do piaui,PI,1
+sao martinho,RS,1
+bugre,MG,1
+buique,PE,1
+buriti,MA,1
+buriti alegre,GO,1
+buriti do tocantins,TO,1
+brejo do cruz,PB,1
+brejo dos santos,PB,1
+brejo grande,SE,1
+sao mateus de minas,MG,1
+sao miguel das matas,BA,1
+sao miguel do aleixo,SE,1
+sao miguel do anta,MG,1
+sao miguel do cambui,PR,1
+cabaceiras do paraguacu,BA,1
+cabeceiras,GO,1
+breves,PA,1
+britania,GO,1
+brotas de macaubas,BA,1
+jenipapo de minas,MG,1
+jequeri,MG,1
+jaquirana,RS,1
+nova independencia,SP,1
+nova ipixuna,PA,1
+nova lacerda,MT,1
+nova laranjeiras,PR,1
+nova luzitania,SP,1
+nova crixas,GO,1
+brasilandia,MS,1
+sao nicolau,RS,1
+sao patricio,GO,1
+sao pedro da agua branca,MA,1
+sao pedro do iguacu,PR,1
+brasileia,AC,1
+brasopolis,MG,1
+braunas,MG,1
+brejetuba,ES,1
+brejo,MA,1
+brejo bonito,MG,1
+boquira,BA,1
+bora,SP,1
+boraceia,SP,1
+sao pedro do sul,RS,1
+sao rafael,RN,1
+sao sebastiao,AL,1
+sao sebastiao da amoreira,PR,1
+brejoes,BA,1
+brejolandia,BA,1
+botupora,BA,1
+nova esperanca do piria,PA,1
+nova esperanca do sudoeste,PR,1
+nova fatima,BA,1
+nova floresta,PB,1
+nova guarita,MT,1
+nova america,GO,1
+nova america da colina,PR,1
+jeriquara,SP,1
+jiquirica,BA,1
+joaima,MG,1
+jataizinho,PR,1
+bom sucesso,PR,1
+sao sebastiao do paraiba,RJ,1
+sao sebastiao do rio verde,MG,1
+sao pedro do butia,RS,1
+nova aurora,GO,1
+nova boa vista,RS,1
+nova brescia,RS,1
+joaquim pires,PI,1
+jose boiteux,SC,1
+jose da penha,RN,1
+jerico,PB,1
+jucas,CE,1
+sao tome,RN,1
+sao vicente ferrer,MA,1
+sao vitor,MG,1
+sapucaia,MG,1
+sao sebastiao da serra,SP,1
+sao sebastiao de campos,RJ,1
+bossoroca,RS,1
+botelho,SP,1
+nobres,MT,1
+nortelandia,MT,1
+nossa senhora das dores,SE,1
+nossa senhora de lourdes,SE,1
+natercia,MG,1
+natividade,TO,1
+natividade da serra,SP,1
+bonito de minas,MG,1
+bonito de santa fe,PB,1
+boquim,SE,1
+bom jesus do amparo,MG,1
+sardoa,MG,1
+sarutaia,SP,1
+satiro dias,BA,1
+saubara,BA,1
+nova araca,RS,1
+serra bonita,MG,1
+bom jesus do araguaia,MT,1
+bom jesus do querendo,RJ,1
+bom jesus do sul,PR,1
+bom retiro,SC,1
+bodoquena,MS,1
+sebastiao leal,PI,1
+sede alvorada,PR,1
+segredo,RS,1
+selbach,RS,1
+senador amaral,MG,1
+senador cortes,MG,1
+senador jose porfirio,PA,1
+senador la rocque,MA,1
+bonfim,RR,1
+joao dourado,BA,1
+boa ventura,RJ,1
+senhora dos remedios,MG,1
+nazare da mata,PE,1
+neopolis,SE,1
+murici,AL,1
+muritiba,BA,1
+murucupi,PA,1
+jurema,PE,1
+juripiranga,PB,1
+juru,PB,1
+juruti,PA,1
+jussara,PR,1
+joselandia,MA,1
+sento se,BA,1
+serio,RS,1
+serra azul,SP,1
+sete de setembro,RS,1
+severiano melo,RN,1
+serra branca,PB,1
+boa vista das missoes,RS,1
+boa vista do burica,RS,1
+boa vista do cadeado,RS,1
+boa vista do sul,RS,1
+bocaina,PI,1
+bodo,RN,1
+serra do salitre,MG,1
+serra dos dourados,PR,1
+serranopolis de minas,MG,1
+senador salgado filho,RS,1
+bom jardim,MA,1
+bom jardim de goias,GO,1
+bom jesus da penha,MG,1
+biritinga,BA,1
+boa esperanca,PR,1
+boa esperanca,RJ,1
+mussurepe,RJ,1
+mutum parana,RO,1
+mutunopolis,GO,1
+nacip raydan,MG,1
+nantes,SP,1
+mucambo,CE,1
+lages,CE,1
+lago verde,MA,1
+lagoa,PB,1
+lagoa d'anta,RN,1
+lagoa da canoa,AL,1
+boa esperanca do iguacu,PR,1
+sertao santana,RS,1
+sobradinho,DF,1
+sobralia,MG,1
+solanea,PB,1
+silvano,MG,1
+silvanopolis,TO,1
+bemposta,RJ,1
+benedito leite,MA,1
+bequimao,MA,1
+berilo,MG,1
+berizal,MG,1
+bertolinia,PI,1
+bertopolis,MG,1
+silveira carvalho,MG,1
+silveira martins,RS,1
+simao pereira,MG,1
+simplicio mendes,PI,1
+belmonte,BA,1
+mucuge,BA,1
+mucurici,ES,1
+muliterno,RS,1
+mundo novo,BA,1
+morro agudo de goias,GO,1
+lagoa do mato,CE,1
+lagoa do piaui,PI,1
+lagoa dos patos,MG,1
+lagoa dos tres cantos,RS,1
+belmonte,SC,1
+barro preto,BA,1
+barrocas,BA,1
+sitio novo,MA,1
+sitio novo,RN,1
+sitio novo do tocantins,TO,1
+barao,RS,1
+barao ataliba nogueira,SP,1
+taboquinhas,BA,1
+tabuleiro do norte,CE,1
+tacuru,MS,1
+barracao,PR,1
+barreira,CE,1
+barro alto,GO,1
+sulina,PR,1
+suzanapolis,SP,1
+siriji,PE,1
+bataipora,MS,1
+barra longa,MG,1
+bela vista de minas,MG,1
+bela vista do maranhao,MA,1
+belem,PB,1
+lagoa real,BA,1
+jussiape,BA,1
+morro da garca,MG,1
+morro de sao paulo,BA,1
+morro do ferro,MG,1
+morro do pilar,MG,1
+morro grande,SC,1
+morro redondo,RS,1
+morro vermelho,MG,1
+mossamedes,GO,1
+monteiro lobato,SP,1
+monteiropolis,AL,1
+lagoao,RS,1
+lagoinha do piaui,PI,1
+laje do muriae,RJ,1
+barra do tarrachil,BA,1
+taiacu,SP,1
+banabuiu,CE,1
+bandeirantes,MS,1
+bandeirantes d'oeste,SP,1
+banzae,BA,1
+tamandare,PE,1
+tamboara,PR,1
+tangara,SC,1
+tanque d'arca,AL,1
+barao de cotegipe,RS,1
+barao de juparana,RJ,1
+barao do triunfo,RS,1
+barauna,RN,1
+balsa nova,PR,1
+barra do jacare,PR,1
+barra do rio azul,RS,1
+tapera,RS,1
+lajeado,TO,1
+lajeado grande,SC,1
+lamarao,BA,1
+lagoa de sao francisco,PI,1
+lagoa de velhos,RN,1
+montividiu do norte,GO,1
+morada nova,PA,1
+laranjal,MG,1
+laranjal,PR,1
+lavrinhas,SP,1
+lagoa salgada,RN,1
+taperuaba,CE,1
+tapinas,SP,1
+tapurah,MT,1
+taquarana,AL,1
+teresina de goias,GO,1
+terezinha,PE,1
+aurilandia,GO,1
+aurora do para,PA,1
+avai,SP,1
+bacaxa,RJ,1
+arvoredo,SC,1
+taquarucu do sul,RS,1
+tavares,RS,1
+tecainda,SP,1
+teixeira,PB,1
+taparuba,MG,1
+baguari,MG,1
+baixa grande,BA,1
+baixa grande do ribeiro,PI,1
+balbinos,SP,1
+terra nova,PE,1
+tibau do sul,RN,1
+telha,SE,1
+arroio trinta,SC,1
+aruana,GO,1
+assare,CE,1
+assuncao,PB,1
+atalaia,AL,1
+atalanta,SC,1
+atilio vivacqua,ES,1
+augustinopolis,TO,1
+aroeiras,PB,1
+arraial d ajuda,BA,1
+tenente ananias,RN,1
+teodoro sampaio,BA,1
+terenos,MS,1
+areial,PB,1
+arenopolis,GO,1
+aribice,BA,1
+lagoa santa,GO,1
+monte belo do sul,RS,1
+monte bonito,RS,1
+monte castelo,SC,1
+monte castelo,SP,1
+monte santo,BA,1
+monsenhor paulo,MG,1
+lencois,BA,1
+leoberto leal,SC,1
+leopoldo de bulhoes,GO,1
+leopolis,PR,1
+liberato salzano,RS,1
+araruna,PB,1
+livramento,PB,1
+arantina,MG,1
+aquidaba,SE,1
+trabiju,SP,1
+tracuateua,PA,1
+traipu,AL,1
+travesseiro,RS,1
+arapua,MG,1
+arara,PB,1
+aragoiania,GO,1
+tiradentes do sul,RS,1
+tocos do moji,MG,1
+termas de ibira,SP,1
+arataca,BA,1
+aratiba,RS,1
+arapoema,TO,1
+aramari,BA,1
+arame,MA,1
+aramina,SP,1
+lidice,RJ,1
+lamim,MG,1
+laranja da terra,ES,1
+montadas,PB,1
+montanhas,RN,1
+monte alegre,PA,1
+monte alegre,RN,1
+monte alegre de sergipe,SE,1
+monte alverne,RS,1
+mocajuba,PA,1
+moeda,MG,1
+lindoia do sul,SC,1
+lindolfo collor,RS,1
+tunapolis,SC,1
+aparecida do rio negro,TO,1
+apiacas,MT,1
+apora,BA,1
+apore,GO,1
+apuarema,BA,1
+tres forquilhas,RS,1
+tres irmaos,RJ,1
+treviso,SC,1
+tome-acu,PA,1
+aracatu,BA,1
+aparecida d'oeste,SP,1
+aparecida de monte alto,SP,1
+araguacu,TO,1
+araguaia,ES,1
+araguana,MA,1
+antonio martins,RN,1
+antunes,MG,1
+loreto,MA,1
+lebon regis,SC,1
+moema,MG,1
+mombaca,CE,1
+moncao,MA,1
+lucena,PB,1
+luis correia,PI,1
+andrequice,MG,1
+angelica,MS,1
+triunfo,PB,1
+triunfo,PE,1
+trombas,GO,1
+tuiuti,SP,1
+tumiritinga,MG,1
+angicos,RN,1
+anguera,BA,1
+angustura,MG,1
+anhandui,MS,1
+anhembi,SP,1
+anhumas,SP,1
+anage,BA,1
+ananas,TO,1
+tuparece,MG,1
+tupassi,PR,1
+turmalina,SP,1
+tururu,CE,1
+turvelandia,GO,1
+antonina do norte,CE,1
+antonio carlos,MG,1
+antonio goncalves,BA,1
+andarai,BA,1
+andre da rocha,RS,1
+amarante,PI,1
+miranda do norte,MA,1
+mirante da serra,RO,1
+miravania,MG,1
+missao velha,CE,1
+missi,CE,1
+mimoso de goias,GO,1
+minas do leao,RS,1
+ubai,MG,1
+ubirajara,SP,1
+angelina,SC,1
+angelo frechiani,ES,1
+angical,BA,1
+angical do piaui,PI,1
+uruburetama,CE,1
+urucania,MG,1
+uirauna,PB,1
+amargosa,BA,1
+america dourada,BA,1
+americo de campos,SP,1
+amontada,CE,1
+amparo da serra,MG,1
+ulianopolis,PA,1
+umburanas,BA,1
+umburatiba,MG,1
+uniao,PI,1
+uniao da serra,RS,1
+uniao do oeste,SC,1
+uniao do sul,MT,1
+anaurilandia,MS,1
+minduri,MG,1
+ministro andreazza,RO,1
+mira estrela,SP,1
+miradouro,MG,1
+miraguai,RS,1
+luziapolis,AL,1
+macambira,SE,1
+macaubal,SP,1
+machadinho,RS,1
+machados,PE,1
+macieira,SC,1
+macuco,RJ,1
+macuco de minas,MG,1
+madalena,CE,1
+amapa do maranhao,MA,1
+uruana de minas,MG,1
+alto paraiso,RO,1
+mae d'agua,PB,1
+lutecia,SP,1
+mendonca,MG,1
+meridiano,SP,1
+mesquita,MG,1
+messias targino,RN,1
+matriz de camaragibe,AL,1
+alto piquiri,PR,1
+alto sao joao,PR,1
+valao do barro,RJ,1
+vale do sol,RS,1
+unistalda,RS,1
+alvorada d'oeste,RO,1
+alvorada do gurgueia,PI,1
+amanari,CE,1
+varzea nova,BA,1
+varzedo,BA,1
+alto alegre,RS,1
+alto alegre do iguacu,PR,1
+alto alegre do maranhao,MA,1
+alto alegre do pindare,MA,1
+alto bela vista,SC,1
+alfredo marcondes,SP,1
+vanini,RS,1
+vargeao,SC,1
+vargem alegre,RJ,1
+vargem grande,MA,1
+vargem grande do rio pardo,MG,1
+vargem grande do soturno,ES,1
+urucuia,MG,1
+alto paraiso,PR,1
+almas,TO,1
+almino afonso,RN,1
+almirante tamandare do sul,RS,1
+mauriti,CE,1
+medicilandia,PA,1
+maiquinique,BA,1
+mairipotaba,GO,1
+major porto,MG,1
+malhador,SE,1
+manaira,PB,1
+manfrinopolis,PR,1
+alpestre,RS,1
+alagoa nova,PB,1
+varzea,PB,1
+varzea do poco,BA,1
+varzea grande,PI,1
+alegrete do piaui,PI,1
+alegria,RS,1
+magalhaes de almeida,MA,1
+matias olimpio,PI,1
+mato rico,PR,1
+matoes,MA,1
+mariopolis,PR,1
+maquine,RS,1
+mar vermelho,AL,1
+mamonas,MG,1
+mampituba,RS,1
+alexandra,PR,1
+alexandrita,MG,1
+aguas frias,SC,1
+vera cruz,RN,1
+alianca,PE,1
+vermelho,MG,1
+vermelho novo,MG,1
+vertentes,PE,1
+aguas mornas,SC,1
+agudo,RS,1
+aiuaba,CE,1
+ajapi,SP,1
+alagoa,MG,1
+alagoa grande,PB,1
+vespasiano correa,RS,1
+vicente dutra,RS,1
+vicentina,MS,1
+vicosa,AL,1
+vicosa,RN,1
+venda branca,SP,1
+alcantara,MA,1
+agisse,SP,1
+vitorinos,MG,1
+abdon batista,SC,1
+xambre,PR,1
+vitorino,PR,1
+viseu,PA,1
+vista alegre,RS,1
+vicosa do ceara,CE,1
+agua doce,SC,1
+agua fria de goias,GO,1
+agua limpa,GO,1
+agua nova,RN,1
+agua preta,PE,1
+aguas claras,RS,1
+acucena,MG,1
+adhemar de barros,PR,1
+planaltina de goias,GO,1
+planaltina do parana,PR,1
+planaltino,BA,1
+planalto,BA,1
+planalto,SP,1
+goncalves dias,MA,1
+gongogi,BA,1
+gentio do ouro,BA,1
+governador eugenio barros,MA,1
+governador mangabeira,BA,1
+graccho cardoso,SE,1
+gramado dos loureiros,RS,1
+vitoria do jari,AP,1
+xexeu,PE,1
+adrianopolis,PR,1
+adustina,BA,1
