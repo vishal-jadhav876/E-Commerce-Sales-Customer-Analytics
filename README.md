@@ -74,3 +74,49 @@ E-Commerce-Sales-Customer-Analytics/
 │   └── ecommerce_data_analysis.sql
 │
 └── README.md
+
+---
+
+# 📸 PROJECT SCREENSHOTS
+
+## 1. Power BI Dashboard
+
+![Power BI Dashboard](Power%20BI/dashboard.png)
+
+---
+
+## 2. Monthly Sales Analysis
+
+![Monthly Sales](Python/screenshots/monthly_sales.png)
+
+---
+
+## 3. Order Status Analysis
+
+![Order Status](Python/screenshots/order_status_analysis.png)
+
+---
+
+## 4. Payment Method Analysis
+
+![Payment Method](Python/screenshots/payment_method_analysis.png)
+
+---
+
+## 5. Customer Review Analysis
+
+![Customer Reviews](Python/screenshots/review_score_distribution.png)
+
+---
+
+## 6. Top 10 Product Categories
+
+![Top Categories](Python/screenshots/top_10_categories.png)
+
+---
+
+## 7. Top 10 Customer Cities
+
+![Top Cities](Python/screenshots/top_10_customer_cities.png)
+
+---
