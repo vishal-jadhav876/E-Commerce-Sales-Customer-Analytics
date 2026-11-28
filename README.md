@@ -507,12 +507,3 @@ Thank you for visiting my project.
 **Developed by Vishal Jadhav**
 ```
 
-### एक महत्त्वाची गोष्ट
-
-तुझ्या ZIP मधील Python Script मध्ये Folder Paths मध्ये काही mismatch आहेत:
-- Script `dataset` शोधते, पण तुझ्या Folder चे नाव `Dataset` आहे.
-- Script Output आणि Screenshots साठी वेगळे Paths वापरते.
-
-म्हणून README मध्ये Run करण्यापूर्वी Paths तपासण्याची सूचना दिली आहे.
-
-**आता हा README वापर.** Images GitHub वर दिसण्यासाठी त्यांचे प्रत्यक्ष Files सुद्धा Repository मध्ये असणे आवश्यक आहे.
